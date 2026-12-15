@@ -1,0 +1,1201 @@
+id_pedido,regiao,canal,tempo_entrega_min,valor_pedido,status,tempo_previsto_min,tempo_foi_estimado,tempo_para_analise_min,valor_foi_estimado,valor_para_analise
+1017,Leste,App,45.0,60.59,Entregue,48,False,45.0,False,60.59
+218,Leste,App,33.0,34.0,Entregue,42,False,33.0,False,34.0
+348,Oeste,Site,54.0,85.7,Entregue,47,False,54.0,False,85.7
+306,Sul,Telefone,27.0,153.9,Entregue,31,False,27.0,False,153.9
+138,Leste,Telefone,28.0,70.74,Entregue,29,False,28.0,False,70.74
+425,Centro,App,46.0,146.1,Entregue,50,False,46.0,False,146.1
+1198,Centro,Site,28.0,149.21,Entregue,26,False,28.0,False,149.21
+975,Centro,App,19.0,100.35,Entregue,26,False,19.0,False,100.35
+459,Oeste,App,29.0,102.42,Entregue,29,False,29.0,False,102.42
+1080,Leste,App,25.0,57.91,Entregue,31,False,25.0,False,57.91
+213,Sul,Site,47.0,133.48,Entregue,41,False,47.0,False,133.48
+365,Oeste,App,,131.4,Em Preparo,46,False,,False,131.4
+681,Centro,App,37.0,157.06,Entregue,52,False,37.0,False,157.06
+363,Centro,App,30.0,109.33,Entregue,35,False,30.0,False,109.33
+967,Norte,App,40.0,94.4,Entregue,35,False,40.0,False,94.4
+1055,Oeste,App,,48.99,Em Preparo,27,False,,False,48.99
+161,Leste,Site,33.0,64.27,Entregue,40,False,33.0,False,64.27
+305,Norte,App,44.0,91.33,Entregue,44,False,44.0,False,91.33
+994,Oeste,App,37.0,30.76,Entregue,28,False,37.0,False,30.76
+599,Sul,Site,50.0,110.99,Entregue,54,False,50.0,False,110.99
+281,Leste,Telefone,29.0,136.2,Entregue,34,False,29.0,False,136.2
+677,Oeste,App,22.0,152.39,Entregue,32,False,22.0,False,152.39
+92,Oeste,App,51.0,79.88,Entregue,34,False,51.0,False,79.88
+313,Leste,Site,48.0,45.97,Entregue,43,False,48.0,False,45.97
+788,Sul,App,40.0,110.97,Entregue,41,False,40.0,False,110.97
+1082,Norte,App,58.0,30.94,Entregue,35,False,58.0,False,30.94
+928,Oeste,App,37.0,130.01,Entregue,36,False,37.0,False,130.01
+869,Sul,Telefone,,137.53,Cancelado,48,False,,False,137.53
+525,Sul,App,,95.91,Em Preparo,38,False,,False,95.91
+7,Norte,App,,119.77,Cancelado,44,False,,False,119.77
+939,Centro,Site,,122.01,Entregue,25,True,44.5,False,122.01
+424,Sul,Site,46.0,90.82,Entregue,30,False,46.0,False,90.82
+289,Norte,Site,,60.1,Em Preparo,47,False,,False,60.1
+1190,Sul,Site,38.0,106.04,Entregue,42,False,38.0,False,106.04
+654,Sul,App,,113.03,Em Preparo,36,False,,False,113.03
+300,Sul,App,,144.92,Em Preparo,33,False,,False,144.92
+571,Norte,App,67.0,59.59,Entregue,44,False,67.0,False,59.59
+786,Sul,App,32.0,,Entregue,26,False,32.0,True,86.08
+756,Norte,Site,,23.53,Cancelado,33,False,,False,23.53
+98,Norte,App,59.0,79.57,Entregue,54,False,59.0,False,79.57
+587,Sul,App,45.0,70.27,Entregue,52,False,45.0,False,70.27
+240,Norte,App,18.0,36.2,Entregue,26,False,18.0,False,36.2
+539,Norte,App,38.0,28.37,Entregue,38,False,38.0,False,28.37
+394,Leste,App,60.0,158.56,Entregue,54,False,60.0,False,158.56
+916,Oeste,App,50.0,121.72,Entregue,47,False,50.0,False,121.72
+687,Sul,App,,101.67,Cancelado,34,False,,False,101.67
+1177,Norte,App,28.0,137.16,Entregue,44,False,28.0,False,137.16
+510,Oeste,Site,37.0,76.01,Entregue,33,False,37.0,False,76.01
+339,Centro,App,,124.97,Cancelado,35,False,,False,124.97
+877,Oeste,Site,,117.69,Cancelado,43,False,,False,117.69
+923,Leste,App,46.0,29.84,Entregue,36,False,46.0,False,29.84
+646,Centro,App,53.0,94.17,Entregue,47,False,53.0,False,94.17
+1167,Oeste,Telefone,,124.61,Entregue,43,True,44.5,False,124.61
+1046,Sul,Site,72.0,118.14,Entregue,54,False,72.0,False,118.14
+385,Centro,App,12.0,122.18,Entregue,30,False,12.0,False,122.18
+822,Sul,App,45.0,39.57,Entregue,45,False,45.0,False,39.57
+556,Oeste,App,52.0,46.15,Entregue,45,False,52.0,False,46.15
+675,Centro,Site,,149.92,Em Preparo,33,False,,False,149.92
+488,Sul,Site,36.0,104.53,Entregue,55,False,36.0,False,104.53
+1036,Leste,App,66.0,141.01,Entregue,50,False,66.0,False,141.01
+870,Sul,App,,114.59,Cancelado,33,False,,False,114.59
+366,Norte,App,10.0,120.81,Entregue,25,False,10.0,False,120.81
+309,Oeste,App,65.0,41.94,Entregue,52,False,65.0,False,41.94
+924,Sul,App,29.0,103.5,Entregue,45,False,29.0,False,103.5
+368,Norte,App,,93.38,Em Preparo,25,False,,False,93.38
+360,Oeste,Site,37.0,56.53,Entregue,46,False,37.0,False,56.53
+497,Sul,App,51.0,149.33,Entregue,51,False,51.0,False,149.33
+881,Norte,App,45.0,143.56,Entregue,27,False,45.0,False,143.56
+342,Centro,Site,,90.43,Cancelado,49,False,,False,90.43
+278,Sul,App,52.0,27.16,Entregue,36,False,52.0,False,27.16
+712,Centro,App,,76.3,Cancelado,36,False,,False,76.3
+890,Centro,App,66.0,77.31,Entregue,34,False,66.0,False,77.31
+740,Centro,Site,55.0,158.7,Entregue,53,False,55.0,False,158.7
+820,Leste,App,25.0,137.96,Entregue,34,False,25.0,False,137.96
+49,Centro,App,56.0,119.85,Entregue,52,False,56.0,False,119.85
+231,Norte,App,,58.81,Cancelado,35,False,,False,58.81
+706,Oeste,Site,,42.47,Cancelado,41,False,,False,42.47
+142,Sul,Site,18.0,47.74,Entregue,43,False,18.0,False,47.74
+276,Sul,App,29.0,114.74,Entregue,40,False,29.0,False,114.74
+1007,Norte,App,43.0,79.43,Entregue,30,False,43.0,False,79.43
+334,Sul,App,56.0,110.94,Entregue,44,False,56.0,False,110.94
+905,Sul,Site,53.0,134.2,Entregue,50,False,53.0,False,134.2
+27,Leste,Site,,93.67,Em Preparo,27,False,,False,93.67
+351,Sul,Site,42.0,89.01,Entregue,41,False,42.0,False,89.01
+430,Norte,Telefone,49.0,108.56,Entregue,38,False,49.0,False,108.56
+30,Leste,App,63.0,23.97,Entregue,51,False,63.0,False,23.97
+659,Leste,Telefone,56.0,131.95,Entregue,50,False,56.0,False,131.95
+817,Leste,App,47.0,84.43,Entregue,55,False,47.0,False,84.43
+295,Leste,App,69.0,119.36,Entregue,46,False,69.0,False,119.36
+945,Norte,App,48.0,68.39,Entregue,36,False,48.0,False,68.39
+86,Sul,Site,,21.99,Cancelado,35,False,,False,21.99
+355,Norte,App,50.0,19.18,Entregue,45,False,50.0,False,19.18
+122,Norte,App,,98.84,Em Preparo,55,False,,False,98.84
+853,Oeste,App,33.0,35.51,Entregue,37,False,33.0,False,35.51
+389,Leste,Telefone,70.0,44.32,Entregue,50,False,70.0,False,44.32
+266,Oeste,App,,102.02,Cancelado,33,False,,False,102.02
+721,Leste,App,40.0,102.03,Entregue,33,False,40.0,False,102.03
+707,Sul,App,32.0,70.6,Entregue,37,False,32.0,False,70.6
+319,Oeste,Site,,148.23,Em Preparo,28,False,,False,148.23
+1154,Norte,App,51.0,119.61,Entregue,41,False,51.0,False,119.61
+1084,Oeste,Site,55.0,62.06,Entregue,29,False,55.0,False,62.06
+963,Leste,App,42.0,40.84,Entregue,26,False,42.0,False,40.84
+632,Leste,App,38.0,20.21,Entregue,52,False,38.0,False,20.21
+801,Oeste,App,58.0,42.69,Entregue,49,False,58.0,False,42.69
+396,Leste,App,49.0,96.82,Entregue,28,False,49.0,False,96.82
+1195,Oeste,App,33.0,70.63,Entregue,28,False,33.0,False,70.63
+971,Leste,App,,44.02,Em Preparo,28,False,,False,44.02
+415,Sul,Telefone,,134.89,Cancelado,35,False,,False,134.89
+1013,Centro,App,71.0,87.13,Entregue,53,False,71.0,False,87.13
+965,Norte,Telefone,41.0,81.81,Entregue,37,False,41.0,False,81.81
+155,Oeste,Site,42.0,26.75,Entregue,40,False,42.0,False,26.75
+997,Norte,App,60.0,91.36,Entregue,48,False,60.0,False,91.36
+1034,Oeste,App,24.0,66.64,Entregue,36,False,24.0,False,66.64
+45,Centro,App,54.0,124.17,Entregue,38,False,54.0,False,124.17
+220,Sul,Site,50.0,115.78,Entregue,42,False,50.0,False,115.78
+432,Norte,App,75.0,134.21,Entregue,49,False,75.0,False,134.21
+576,Sul,App,75.0,78.95,Entregue,40,False,75.0,False,78.95
+769,Norte,Site,23.0,121.93,Entregue,44,False,23.0,False,121.93
+1124,Oeste,App,36.0,63.82,Entregue,36,False,36.0,False,63.82
+427,Sul,App,10.0,137.18,Entregue,25,False,10.0,False,137.18
+935,Sul,Site,50.0,,Entregue,52,False,50.0,True,86.08
+637,Norte,App,31.0,113.15,Entregue,25,False,31.0,False,113.15
+393,Oeste,Telefone,51.0,96.39,Entregue,42,False,51.0,False,96.39
+1139,Sul,Site,,24.43,Em Preparo,36,False,,False,24.43
+983,Sul,App,68.0,89.87,Entregue,52,False,68.0,False,89.87
+964,Leste,App,60.0,139.89,Entregue,52,False,60.0,False,139.89
+832,Sul,App,36.0,117.24,Entregue,41,False,36.0,False,117.24
+1121,Oeste,Site,49.0,106.51,Entregue,47,False,49.0,False,106.51
+537,Oeste,App,54.0,,Entregue,49,False,54.0,True,86.08
+655,Norte,App,26.0,79.79,Entregue,46,False,26.0,False,79.79
+952,Sul,App,,107.01,Em Preparo,32,False,,False,107.01
+562,Centro,App,48.0,79.1,Entregue,52,False,48.0,False,79.1
+1,Sul,App,,71.9,Cancelado,30,False,,False,71.9
+433,Sul,Site,50.0,80.34,Entregue,44,False,50.0,False,80.34
+718,Norte,App,36.0,113.35,Entregue,41,False,36.0,False,113.35
+279,Leste,App,,113.63,Entregue,46,True,44.5,False,113.63
+787,Norte,Site,,147.77,Em Preparo,32,False,,False,147.77
+326,Leste,App,31.0,28.58,Entregue,41,False,31.0,False,28.58
+323,Sul,Site,37.0,141.05,Entregue,30,False,37.0,False,141.05
+473,Sul,App,,128.96,Em Preparo,40,False,,False,128.96
+925,Leste,Site,66.0,68.97,Entregue,53,False,66.0,False,68.97
+755,Oeste,App,35.0,72.84,Entregue,48,False,35.0,False,72.84
+303,Sul,App,,24.02,Cancelado,30,False,,False,24.02
+462,Sul,Site,54.0,124.36,Entregue,46,False,54.0,False,124.36
+1020,Centro,Site,61.0,159.69,Entregue,50,False,61.0,False,159.69
+1043,Sul,Site,,140.2,Cancelado,53,False,,False,140.2
+886,Oeste,Site,44.0,133.84,Entregue,55,False,44.0,False,133.84
+479,Oeste,Site,72.0,118.03,Entregue,54,False,72.0,False,118.03
+841,Oeste,App,66.0,18.55,Entregue,40,False,66.0,False,18.55
+80,Leste,App,55.0,94.34,Entregue,34,False,55.0,False,94.34
+117,Norte,App,,98.91,Cancelado,49,False,,False,98.91
+842,Sul,App,,101.26,Em Preparo,44,False,,False,101.26
+253,Norte,App,50.0,137.0,Entregue,31,False,50.0,False,137.0
+811,Oeste,Site,,51.31,Em Preparo,39,False,,False,51.31
+65,Centro,App,48.0,157.24,Entregue,28,False,48.0,False,157.24
+998,Centro,App,38.0,129.84,Entregue,51,False,38.0,False,129.84
+77,Oeste,App,47.0,28.7,Entregue,53,False,47.0,False,28.7
+405,Centro,Site,,74.28,Em Preparo,30,False,,False,74.28
+421,Leste,Telefone,,81.84,Cancelado,33,False,,False,81.84
+837,Leste,App,51.0,48.36,Entregue,54,False,51.0,False,48.36
+178,Leste,App,,100.08,Cancelado,27,False,,False,100.08
+18,Leste,Telefone,,71.2,Cancelado,51,False,,False,71.2
+828,Centro,Site,28.0,153.28,Entregue,25,False,28.0,False,153.28
+784,Centro,App,,68.81,Em Preparo,46,False,,False,68.81
+133,Norte,Site,,88.96,Cancelado,36,False,,False,88.96
+531,Leste,App,29.0,,Entregue,34,False,29.0,True,86.08
+6,Centro,Site,29.0,124.99,Entregue,25,False,29.0,False,124.99
+938,Sul,App,24.0,75.12,Entregue,35,False,24.0,False,75.12
+604,Sul,Site,47.0,85.59,Entregue,43,False,47.0,False,85.59
+509,Oeste,App,30.0,151.61,Entregue,25,False,30.0,False,151.61
+452,Oeste,App,52.0,122.58,Entregue,54,False,52.0,False,122.58
+770,Leste,App,44.0,34.16,Entregue,29,False,44.0,False,34.16
+211,Centro,Site,,,Cancelado,41,False,,True,86.08
+1078,Leste,App,,81.94,Cancelado,39,False,,False,81.94
+548,Centro,App,62.0,,Entregue,38,False,62.0,True,86.08
+254,Centro,App,30.0,147.24,Entregue,46,False,30.0,False,147.24
+708,Sul,App,55.0,101.14,Entregue,52,False,55.0,False,101.14
+235,Norte,App,47.0,55.44,Entregue,41,False,47.0,False,55.44
+1001,Oeste,App,,159.52,Em Preparo,54,False,,False,159.52
+428,Leste,App,29.0,104.9,Entregue,32,False,29.0,False,104.9
+159,Norte,Site,45.0,33.28,Entregue,48,False,45.0,False,33.28
+1107,Norte,App,,78.18,Em Preparo,42,False,,False,78.18
+201,Sul,App,56.0,154.92,Entregue,38,False,56.0,False,154.92
+450,Sul,Telefone,,64.95,Cancelado,46,False,,False,64.95
+40,Norte,Site,48.0,104.73,Entregue,41,False,48.0,False,104.73
+141,Leste,App,,98.28,Cancelado,44,False,,False,98.28
+1065,Centro,Site,,20.68,Em Preparo,29,False,,False,20.68
+1099,Norte,App,,,Em Preparo,31,False,,True,86.08
+826,Sul,Site,40.0,119.99,Entregue,40,False,40.0,False,119.99
+588,Oeste,App,67.0,70.01,Entregue,54,False,67.0,False,70.01
+878,Sul,Site,44.0,150.78,Entregue,31,False,44.0,False,150.78
+495,Centro,Site,10.0,132.31,Entregue,29,False,10.0,False,132.31
+586,Leste,App,44.0,,Entregue,28,False,44.0,True,86.08
+1028,Norte,App,,112.51,Em Preparo,49,False,,False,112.51
+748,Oeste,App,,,Em Preparo,27,False,,True,86.08
+830,Sul,App,35.0,60.37,Entregue,49,False,35.0,False,60.37
+126,Oeste,Site,30.0,159.93,Entregue,40,False,30.0,False,159.93
+99,Leste,App,55.0,115.05,Entregue,44,False,55.0,False,115.05
+844,Sul,Site,26.0,75.62,Entregue,31,False,26.0,False,75.62
+490,Oeste,Site,66.0,53.41,Entregue,33,False,66.0,False,53.41
+854,Sul,Telefone,,67.49,Entregue,44,True,44.5,False,67.49
+1050,Norte,App,30.0,60.33,Entregue,42,False,30.0,False,60.33
+401,Leste,Telefone,57.0,123.1,Entregue,49,False,57.0,False,123.1
+513,Leste,App,39.0,121.64,Entregue,45,False,39.0,False,121.64
+1077,Sul,App,,145.67,Em Preparo,33,False,,False,145.67
+259,Sul,App,35.0,122.04,Entregue,45,False,35.0,False,122.04
+367,Oeste,Site,,57.22,Em Preparo,42,False,,False,57.22
+762,Sul,App,18.0,99.29,Entregue,36,False,18.0,False,99.29
+448,Centro,App,36.0,40.95,Entregue,27,False,36.0,False,40.95
+814,Oeste,Telefone,,111.7,Cancelado,36,False,,False,111.7
+747,Sul,Telefone,,,Em Preparo,34,False,,True,86.08
+181,Centro,App,33.0,93.34,Entregue,28,False,33.0,False,93.34
+1174,Leste,App,65.0,34.84,Entregue,48,False,65.0,False,34.84
+843,Oeste,App,35.0,68.69,Entregue,30,False,35.0,False,68.69
+1041,Leste,Site,,71.93,Em Preparo,49,False,,False,71.93
+991,Sul,Site,,145.34,Cancelado,25,False,,False,145.34
+493,Oeste,App,20.0,153.13,Entregue,37,False,20.0,False,153.13
+482,Oeste,App,36.0,118.7,Entregue,46,False,36.0,False,118.7
+907,Sul,App,17.0,39.06,Entregue,27,False,17.0,False,39.06
+88,Sul,App,36.0,81.73,Entregue,43,False,36.0,False,81.73
+676,Sul,App,57.0,127.15,Entregue,44,False,57.0,False,127.15
+1038,Norte,App,66.0,127.22,Entregue,49,False,66.0,False,127.22
+867,Centro,Site,48.0,58.06,Entregue,43,False,48.0,False,58.06
+1092,Oeste,App,69.0,158.34,Entregue,53,False,69.0,False,158.34
+612,Leste,Site,49.0,65.83,Entregue,47,False,49.0,False,65.83
+491,Centro,Telefone,62.0,73.91,Entregue,45,False,62.0,False,73.91
+1137,Centro,Site,27.0,56.06,Entregue,31,False,27.0,False,56.06
+284,Norte,App,66.0,93.87,Entregue,53,False,66.0,False,93.87
+310,Centro,App,35.0,154.8,Entregue,41,False,35.0,False,154.8
+158,Centro,App,54.0,111.15,Entregue,40,False,54.0,False,111.15
+992,Centro,Telefone,,115.58,Cancelado,54,False,,False,115.58
+288,Norte,App,48.0,67.61,Entregue,50,False,48.0,False,67.61
+383,Centro,App,65.0,78.89,Entregue,48,False,65.0,False,78.89
+480,Sul,Site,41.0,18.26,Entregue,50,False,41.0,False,18.26
+911,Centro,Site,,42.67,Entregue,44,True,44.5,False,42.67
+765,Norte,App,,94.38,Cancelado,55,False,,False,94.38
+458,Oeste,Site,20.0,158.59,Entregue,37,False,20.0,False,158.59
+156,Sul,Telefone,,158.73,Em Preparo,39,False,,False,158.73
+347,Oeste,Site,38.0,28.47,Entregue,28,False,38.0,False,28.47
+738,Sul,App,,111.11,Cancelado,42,False,,False,111.11
+920,Centro,Site,,29.59,Cancelado,50,False,,False,29.59
+585,Sul,App,40.0,53.15,Entregue,35,False,40.0,False,53.15
+930,Oeste,Site,65.0,127.84,Entregue,52,False,65.0,False,127.84
+1051,Norte,Site,62.0,19.95,Entregue,51,False,62.0,False,19.95
+1117,Leste,App,,32.66,Em Preparo,39,False,,False,32.66
+823,Sul,App,40.0,93.67,Entregue,34,False,40.0,False,93.67
+9,Oeste,Site,,57.67,Em Preparo,26,False,,False,57.67
+73,Oeste,App,57.0,157.09,Entregue,40,False,57.0,False,157.09
+802,Norte,Telefone,41.0,39.47,Entregue,40,False,41.0,False,39.47
+709,Centro,Site,10.0,26.97,Entregue,26,False,10.0,False,26.97
+648,Oeste,Site,,52.52,Em Preparo,46,False,,False,52.52
+813,Norte,Site,48.0,40.77,Entregue,45,False,48.0,False,40.77
+892,Oeste,Site,86.0,136.81,Entregue,50,False,86.0,False,136.81
+275,Sul,App,58.0,105.24,Entregue,42,False,58.0,False,105.24
+917,Leste,App,65.0,56.44,Entregue,50,False,65.0,False,56.44
+940,Norte,Telefone,,71.69,Em Preparo,39,False,,False,71.69
+858,Centro,Telefone,38.0,83.52,Entregue,37,False,38.0,False,83.52
+189,Leste,App,,120.43,Em Preparo,48,False,,False,120.43
+320,Norte,Site,,89.92,Cancelado,46,False,,False,89.92
+301,Sul,App,,123.66,Em Preparo,35,False,,False,123.66
+1073,Sul,App,24.0,110.61,Entregue,26,False,24.0,False,110.61
+580,Norte,App,45.0,114.79,Entregue,38,False,45.0,False,114.79
+555,Oeste,App,,,Cancelado,32,False,,True,86.08
+455,Centro,Site,63.0,34.98,Entregue,45,False,63.0,False,34.98
+724,Centro,Telefone,,132.74,Em Preparo,28,False,,False,132.74
+696,Norte,App,50.0,73.31,Entregue,49,False,50.0,False,73.31
+692,Norte,Site,,39.76,Cancelado,43,False,,False,39.76
+434,Norte,App,30.0,75.08,Entregue,38,False,30.0,False,75.08
+261,Norte,Telefone,58.0,150.21,Entregue,52,False,58.0,False,150.21
+616,Oeste,Site,,150.15,Cancelado,36,False,,False,150.15
+1059,Leste,App,33.0,114.92,Entregue,31,False,33.0,False,114.92
+63,Sul,Telefone,,98.24,Entregue,46,True,44.5,False,98.24
+1130,Centro,App,49.0,104.66,Entregue,37,False,49.0,False,104.66
+438,Norte,App,,55.16,Entregue,44,True,44.5,False,55.16
+496,Centro,App,,,Em Preparo,38,False,,True,86.08
+358,Centro,App,36.0,123.26,Entregue,47,False,36.0,False,123.26
+639,Centro,App,,131.5,Em Preparo,40,False,,False,131.5
+392,Oeste,App,49.0,127.37,Entregue,40,False,49.0,False,127.37
+946,Oeste,App,49.0,133.79,Entregue,53,False,49.0,False,133.79
+806,Oeste,App,56.0,83.22,Entregue,55,False,56.0,False,83.22
+1153,Sul,App,,45.98,Cancelado,50,False,,False,45.98
+381,Leste,App,54.0,148.74,Entregue,50,False,54.0,False,148.74
+207,Sul,Telefone,71.0,84.52,Entregue,55,False,71.0,False,84.52
+1138,Oeste,App,,111.17,Entregue,26,True,44.5,False,111.17
+1068,Sul,App,,53.44,Em Preparo,53,False,,False,53.44
+1000,Norte,Telefone,66.0,120.91,Entregue,55,False,66.0,False,120.91
+1120,Centro,Telefone,14.0,,Entregue,38,False,14.0,True,86.08
+282,Norte,App,66.0,102.99,Entregue,51,False,66.0,False,102.99
+516,Centro,App,38.0,,Entregue,53,False,38.0,True,86.08
+78,Norte,App,,33.81,Em Preparo,27,False,,False,33.81
+1008,Leste,App,,79.15,Em Preparo,47,False,,False,79.15
+501,Centro,Telefone,55.0,29.7,Entregue,48,False,55.0,False,29.7
+477,Centro,App,46.0,50.96,Entregue,46,False,46.0,False,50.96
+356,Oeste,Site,17.0,91.71,Entregue,25,False,17.0,False,91.71
+442,Centro,App,57.0,80.6,Entregue,50,False,57.0,False,80.6
+663,Norte,App,61.0,109.7,Entregue,48,False,61.0,False,109.7
+737,Sul,App,60.0,70.97,Entregue,41,False,60.0,False,70.97
+449,Centro,App,,159.83,Cancelado,53,False,,False,159.83
+1016,Sul,Site,52.0,77.11,Entregue,27,False,52.0,False,77.11
+1096,Sul,Site,,103.38,Em Preparo,55,False,,False,103.38
+412,Sul,App,,149.29,Cancelado,29,False,,False,149.29
+860,Oeste,App,,134.96,Em Preparo,27,False,,False,134.96
+378,Leste,Site,19.0,67.59,Entregue,31,False,19.0,False,67.59
+862,Sul,Site,38.0,73.19,Entregue,47,False,38.0,False,73.19
+270,Leste,Site,40.0,154.89,Entregue,41,False,40.0,False,154.89
+883,Sul,App,,32.25,Cancelado,46,False,,False,32.25
+53,Oeste,Site,,79.82,Cancelado,38,False,,False,79.82
+174,Sul,Site,36.0,76.92,Entregue,27,False,36.0,False,76.92
+76,Leste,Site,,21.46,Em Preparo,28,False,,False,21.46
+1053,Oeste,Site,31.0,65.37,Entregue,42,False,31.0,False,65.37
+1182,Leste,App,47.0,19.33,Entregue,46,False,47.0,False,19.33
+657,Leste,App,76.0,129.47,Entregue,53,False,76.0,False,129.47
+233,Norte,App,42.0,,Entregue,44,False,42.0,True,86.08
+478,Sul,Telefone,37.0,111.88,Entregue,50,False,37.0,False,111.88
+426,Sul,App,54.0,,Entregue,44,False,54.0,True,86.08
+566,Leste,Site,45.0,99.05,Entregue,27,False,45.0,False,99.05
+894,Centro,App,49.0,80.17,Entregue,51,False,49.0,False,80.17
+752,Norte,Site,,,Em Preparo,35,False,,True,86.08
+127,Sul,App,45.0,146.09,Entregue,28,False,45.0,False,146.09
+797,Centro,App,,116.41,Em Preparo,46,False,,False,116.41
+670,Centro,Telefone,45.0,86.62,Entregue,25,False,45.0,False,86.62
+316,Sul,App,,126.01,Em Preparo,27,False,,False,126.01
+976,Oeste,App,30.0,151.08,Entregue,31,False,30.0,False,151.08
+717,Centro,Site,,51.65,Em Preparo,41,False,,False,51.65
+109,Leste,Site,51.0,34.26,Entregue,42,False,51.0,False,34.26
+515,Oeste,Site,38.0,121.21,Entregue,41,False,38.0,False,121.21
+903,Sul,App,41.0,143.33,Entregue,28,False,41.0,False,143.33
+950,Leste,App,36.0,104.55,Entregue,25,False,36.0,False,104.55
+798,Oeste,App,45.0,74.63,Entregue,31,False,45.0,False,74.63
+793,Oeste,Telefone,42.0,44.7,Entregue,47,False,42.0,False,44.7
+529,Sul,App,,92.69,Em Preparo,41,False,,False,92.69
+949,Norte,App,50.0,34.13,Entregue,36,False,50.0,False,34.13
+720,Norte,Telefone,43.0,132.02,Entregue,48,False,43.0,False,132.02
+767,Leste,Site,62.0,19.55,Entregue,44,False,62.0,False,19.55
+506,Norte,App,,126.04,Cancelado,48,False,,False,126.04
+948,Norte,Site,51.0,92.06,Entregue,50,False,51.0,False,92.06
+81,Centro,Site,46.0,107.65,Entregue,41,False,46.0,False,107.65
+773,Oeste,Site,29.0,154.07,Entregue,33,False,29.0,False,154.07
+649,Leste,App,,59.33,Em Preparo,35,False,,False,59.33
+808,Sul,Site,23.0,134.45,Entregue,28,False,23.0,False,134.45
+239,Centro,App,,145.69,Em Preparo,45,False,,False,145.69
+619,Norte,App,,115.38,Em Preparo,40,False,,False,115.38
+340,Oeste,App,62.0,83.11,Entregue,49,False,62.0,False,83.11
+1145,Centro,Site,,39.13,Cancelado,28,False,,False,39.13
+665,Sul,App,49.0,35.81,Entregue,52,False,49.0,False,35.81
+1002,Sul,Telefone,,156.27,Em Preparo,26,False,,False,156.27
+357,Centro,Site,24.0,85.65,Entregue,32,False,24.0,False,85.65
+742,Centro,App,49.0,33.87,Entregue,39,False,49.0,False,33.87
+954,Centro,Site,,19.15,Em Preparo,52,False,,False,19.15
+238,Oeste,App,,80.96,Cancelado,28,False,,False,80.96
+936,Leste,App,49.0,87.78,Entregue,55,False,49.0,False,87.78
+908,Sul,App,27.0,66.49,Entregue,33,False,27.0,False,66.49
+11,Norte,Site,41.0,147.5,Entregue,36,False,41.0,False,147.5
+561,Sul,App,,102.39,Cancelado,38,False,,False,102.39
+956,Leste,Site,62.0,62.99,Entregue,54,False,62.0,False,62.99
+406,Oeste,App,38.0,42.05,Entregue,33,False,38.0,False,42.05
+653,Sul,App,,107.09,Em Preparo,49,False,,False,107.09
+1094,Leste,App,,127.5,Cancelado,37,False,,False,127.5
+236,Centro,Telefone,53.0,126.62,Entregue,55,False,53.0,False,126.62
+968,Centro,App,33.0,32.13,Entregue,29,False,33.0,False,32.13
+630,Leste,App,24.0,122.42,Entregue,26,False,24.0,False,122.42
+626,Leste,Site,46.0,43.03,Entregue,30,False,46.0,False,43.03
+91,Centro,Site,50.0,140.3,Entregue,50,False,50.0,False,140.3
+1140,Sul,Site,17.0,62.05,Entregue,27,False,17.0,False,62.05
+693,Leste,Site,44.0,65.83,Entregue,39,False,44.0,False,65.83
+995,Centro,App,,34.62,Em Preparo,42,False,,False,34.62
+435,Centro,App,45.0,32.32,Entregue,29,False,45.0,False,32.32
+222,Oeste,Site,,34.96,Entregue,47,True,44.5,False,34.96
+250,Leste,App,37.0,81.16,Entregue,37,False,37.0,False,81.16
+200,Centro,Site,28.0,33.58,Entregue,26,False,28.0,False,33.58
+277,Oeste,App,,27.6,Cancelado,41,False,,False,27.6
+1022,Centro,Site,15.0,57.67,Entregue,50,False,15.0,False,57.67
+176,Sul,App,45.0,129.23,Entregue,41,False,45.0,False,129.23
+1184,Oeste,App,48.0,159.02,Entregue,44,False,48.0,False,159.02
+597,Leste,App,66.0,47.95,Entregue,52,False,66.0,False,47.95
+1166,Leste,Telefone,35.0,89.83,Entregue,26,False,35.0,False,89.83
+615,Oeste,Site,,155.31,Em Preparo,51,False,,False,155.31
+82,Centro,App,34.0,104.15,Entregue,28,False,34.0,False,104.15
+922,Norte,Telefone,55.0,43.07,Entregue,50,False,55.0,False,43.07
+959,Norte,App,56.0,122.12,Entregue,49,False,56.0,False,122.12
+460,Leste,App,21.0,32.68,Entregue,37,False,21.0,False,32.68
+318,Sul,App,49.0,83.36,Entregue,29,False,49.0,False,83.36
+859,Norte,App,43.0,64.1,Entregue,39,False,43.0,False,64.1
+856,Oeste,Site,79.0,73.74,Entregue,54,False,79.0,False,73.74
+579,Norte,App,49.0,74.26,Entregue,54,False,49.0,False,74.26
+776,Sul,App,,77.48,Cancelado,46,False,,False,77.48
+1125,Centro,App,,33.2,Em Preparo,39,False,,False,33.2
+315,Norte,App,,97.44,Cancelado,43,False,,False,97.44
+1030,Centro,App,62.0,156.36,Entregue,46,False,62.0,False,156.36
+993,Sul,Site,81.0,62.17,Entregue,55,False,81.0,False,62.17
+262,Oeste,Site,63.0,138.82,Entregue,53,False,63.0,False,138.82
+1023,Leste,App,37.0,65.49,Entregue,38,False,37.0,False,65.49
+683,Leste,Telefone,,93.0,Cancelado,31,False,,False,93.0
+193,Sul,App,35.0,77.42,Entregue,25,False,35.0,False,77.42
+272,Norte,App,37.0,122.25,Entregue,55,False,37.0,False,122.25
+533,Norte,Telefone,32.0,148.71,Entregue,34,False,32.0,False,148.71
+535,Sul,Site,40.0,65.38,Entregue,30,False,40.0,False,65.38
+850,Sul,Site,,112.69,Em Preparo,38,False,,False,112.69
+863,Sul,App,60.0,157.09,Entregue,43,False,60.0,False,157.09
+144,Sul,Site,56.0,53.76,Entregue,32,False,56.0,False,53.76
+244,Sul,App,46.0,140.9,Entregue,32,False,46.0,False,140.9
+119,Sul,Site,,34.62,Em Preparo,41,False,,False,34.62
+606,Oeste,App,28.0,38.13,Entregue,33,False,28.0,False,38.13
+470,Oeste,Site,,60.67,Em Preparo,34,False,,False,60.67
+716,Norte,App,45.0,25.96,Entregue,43,False,45.0,False,25.96
+749,Centro,Site,38.0,111.51,Entregue,33,False,38.0,False,111.51
+338,Oeste,App,25.0,101.0,Entregue,31,False,25.0,False,101.0
+1127,Centro,App,32.0,50.33,Entregue,28,False,32.0,False,50.33
+380,Sul,App,55.0,44.16,Entregue,29,False,55.0,False,44.16
+400,Norte,App,47.0,20.9,Entregue,42,False,47.0,False,20.9
+534,Leste,Site,,39.67,Cancelado,31,False,,False,39.67
+803,Oeste,App,,112.87,Cancelado,46,False,,False,112.87
+1156,Centro,Site,,,Cancelado,26,False,,True,86.08
+21,Leste,App,,,Em Preparo,42,False,,True,86.08
+679,Oeste,App,18.0,138.33,Entregue,26,False,18.0,False,138.33
+664,Norte,Site,53.0,116.44,Entregue,51,False,53.0,False,116.44
+536,Leste,App,23.0,51.43,Entregue,30,False,23.0,False,51.43
+703,Leste,App,27.0,126.52,Entregue,27,False,27.0,False,126.52
+792,Leste,App,,125.61,Em Preparo,45,False,,False,125.61
+824,Leste,App,,80.58,Cancelado,52,False,,False,80.58
+528,Sul,App,39.0,68.79,Entregue,45,False,39.0,False,68.79
+775,Centro,Site,14.0,68.33,Entregue,31,False,14.0,False,68.33
+1187,Centro,App,37.0,107.45,Entregue,37,False,37.0,False,107.45
+700,Norte,App,,84.29,Em Preparo,43,False,,False,84.29
+818,Oeste,App,70.0,130.74,Entregue,52,False,70.0,False,130.74
+764,Norte,App,58.0,31.72,Entregue,51,False,58.0,False,31.72
+1135,Sul,App,55.0,135.11,Entregue,40,False,55.0,False,135.11
+569,Centro,App,23.0,39.79,Entregue,25,False,23.0,False,39.79
+420,Oeste,App,,23.74,Cancelado,38,False,,False,23.74
+1165,Leste,App,60.0,112.71,Entregue,41,False,60.0,False,112.71
+336,Sul,App,,142.02,Em Preparo,30,False,,False,142.02
+437,Leste,App,,94.21,Em Preparo,52,False,,False,94.21
+175,Sul,App,51.0,142.13,Entregue,41,False,51.0,False,142.13
+173,Leste,App,70.0,146.18,Entregue,50,False,70.0,False,146.18
+1031,Leste,Site,59.0,71.53,Entregue,36,False,59.0,False,71.53
+1186,Centro,Site,43.0,28.94,Entregue,53,False,43.0,False,28.94
+439,Leste,App,51.0,23.56,Entregue,45,False,51.0,False,23.56
+896,Centro,Site,66.0,156.04,Entregue,50,False,66.0,False,156.04
+678,Norte,App,,87.62,Em Preparo,40,False,,False,87.62
+819,Norte,App,,90.57,Cancelado,26,False,,False,90.57
+563,Centro,App,,132.8,Entregue,52,True,44.5,False,132.8
+463,Norte,Site,20.0,147.91,Entregue,28,False,20.0,False,147.91
+1168,Centro,App,63.0,119.96,Entregue,53,False,63.0,False,119.96
+297,Sul,Site,53.0,137.57,Entregue,55,False,53.0,False,137.57
+1087,Oeste,Site,46.0,20.65,Entregue,34,False,46.0,False,20.65
+888,Norte,App,51.0,130.22,Entregue,48,False,51.0,False,130.22
+190,Sul,App,58.0,61.48,Entregue,45,False,58.0,False,61.48
+379,Oeste,App,46.0,108.72,Entregue,49,False,46.0,False,108.72
+809,Oeste,App,60.0,33.51,Entregue,39,False,60.0,False,33.51
+628,Centro,App,64.0,154.22,Entregue,38,False,64.0,False,154.22
+456,Oeste,Site,65.0,45.27,Entregue,44,False,65.0,False,45.27
+595,Centro,Telefone,35.0,147.06,Entregue,42,False,35.0,False,147.06
+290,Centro,App,47.0,157.81,Entregue,39,False,47.0,False,157.81
+312,Norte,App,57.0,27.86,Entregue,45,False,57.0,False,27.86
+225,Centro,App,,64.74,Em Preparo,33,False,,False,64.74
+204,Sul,Telefone,46.0,31.96,Entregue,35,False,46.0,False,31.96
+1005,Centro,Site,39.0,39.72,Entregue,28,False,39.0,False,39.72
+666,Sul,App,61.0,29.78,Entregue,50,False,61.0,False,29.78
+1057,Oeste,App,40.0,18.17,Entregue,35,False,40.0,False,18.17
+3,Norte,Telefone,59.0,134.7,Entregue,45,False,59.0,False,134.7
+815,Norte,App,37.0,71.9,Entregue,32,False,37.0,False,71.9
+241,Oeste,Telefone,64.0,35.17,Entregue,45,False,64.0,False,35.17
+328,Oeste,App,,122.24,Cancelado,44,False,,False,122.24
+398,Sul,Telefone,35.0,53.76,Entregue,41,False,35.0,False,53.76
+715,Sul,App,,97.9,Cancelado,39,False,,False,97.9
+1172,Norte,App,85.0,93.18,Entregue,52,False,85.0,False,93.18
+918,Sul,App,47.0,109.3,Entregue,42,False,47.0,False,109.3
+1086,Leste,App,25.0,146.16,Entregue,27,False,25.0,False,146.16
+280,Norte,App,67.0,136.94,Entregue,44,False,67.0,False,136.94
+982,Oeste,App,45.0,,Entregue,44,False,45.0,True,86.08
+247,Oeste,App,53.0,94.86,Entregue,49,False,53.0,False,94.86
+1200,Sul,App,33.0,72.08,Entregue,36,False,33.0,False,72.08
+1033,Oeste,App,21.0,61.29,Entregue,31,False,21.0,False,61.29
+921,Sul,App,33.0,67.29,Entregue,53,False,33.0,False,67.29
+487,Sul,Site,55.0,81.24,Entregue,46,False,55.0,False,81.24
+237,Oeste,App,39.0,92.21,Entregue,47,False,39.0,False,92.21
+123,Leste,App,68.0,108.17,Entregue,51,False,68.0,False,108.17
+857,Norte,App,,,Cancelado,47,False,,True,86.08
+85,Centro,App,47.0,31.83,Entregue,34,False,47.0,False,31.83
+726,Oeste,App,,66.32,Em Preparo,50,False,,False,66.32
+44,Norte,App,24.0,146.51,Entregue,35,False,24.0,False,146.51
+59,Oeste,App,,27.57,Entregue,45,True,44.5,False,27.57
+124,Oeste,Site,,83.81,Em Preparo,46,False,,False,83.81
+668,Centro,App,51.0,90.33,Entregue,49,False,51.0,False,90.33
+725,Sul,Site,28.0,91.32,Entregue,28,False,28.0,False,91.32
+352,Centro,App,31.0,116.26,Entregue,25,False,31.0,False,116.26
+137,Centro,App,39.0,81.86,Entregue,31,False,39.0,False,81.86
+584,Leste,App,,121.5,Em Preparo,54,False,,False,121.5
+897,Sul,App,33.0,75.21,Entregue,40,False,33.0,False,75.21
+1056,Norte,App,,153.35,Em Preparo,48,False,,False,153.35
+408,Centro,App,38.0,59.24,Entregue,32,False,38.0,False,59.24
+1074,Sul,Site,50.0,29.3,Entregue,34,False,50.0,False,29.3
+610,Sul,App,46.0,110.96,Entregue,54,False,46.0,False,110.96
+23,Leste,Site,19.0,42.0,Entregue,36,False,19.0,False,42.0
+60,Oeste,App,60.0,62.54,Entregue,52,False,60.0,False,62.54
+180,Norte,Site,45.0,144.01,Entregue,44,False,45.0,False,144.01
+299,Sul,Site,,112.0,Em Preparo,36,False,,False,112.0
+308,Sul,App,,47.31,Cancelado,51,False,,False,47.31
+19,Norte,Telefone,14.0,85.08,Entregue,34,False,14.0,False,85.08
+1112,Norte,App,56.0,58.99,Entregue,33,False,56.0,False,58.99
+214,Centro,Telefone,69.0,105.88,Entregue,50,False,69.0,False,105.88
+1148,Oeste,Site,47.0,73.55,Entregue,48,False,47.0,False,73.55
+182,Leste,Telefone,15.0,,Entregue,30,False,15.0,True,86.08
+154,Centro,App,59.0,60.4,Entregue,50,False,59.0,False,60.4
+915,Leste,App,67.0,94.43,Entregue,51,False,67.0,False,94.43
+115,Centro,Site,36.0,108.62,Entregue,43,False,36.0,False,108.62
+335,Norte,App,,42.63,Em Preparo,25,False,,False,42.63
+391,Oeste,Site,43.0,60.39,Entregue,38,False,43.0,False,60.39
+565,Sul,Site,56.0,76.62,Entregue,47,False,56.0,False,76.62
+800,Leste,App,61.0,45.02,Entregue,45,False,61.0,False,45.02
+966,Norte,Telefone,,96.03,Cancelado,30,False,,False,96.03
+1004,Oeste,App,63.0,149.4,Entregue,39,False,63.0,False,149.4
+445,Centro,App,59.0,109.29,Entregue,50,False,59.0,False,109.29
+41,Sul,Site,,90.46,Entregue,31,True,44.5,False,90.46
+1160,Centro,Site,60.0,150.18,Entregue,55,False,60.0,False,150.18
+1014,Oeste,App,72.0,126.64,Entregue,50,False,72.0,False,126.64
+790,Centro,App,44.0,69.84,Entregue,50,False,44.0,False,69.84
+384,Norte,App,19.0,117.58,Entregue,28,False,19.0,False,117.58
+557,Centro,App,39.0,100.17,Entregue,49,False,39.0,False,100.17
+575,Norte,App,,84.56,Em Preparo,54,False,,False,84.56
+20,Leste,Site,43.0,53.75,Entregue,31,False,43.0,False,53.75
+397,Oeste,App,,66.94,Cancelado,45,False,,False,66.94
+486,Centro,App,57.0,109.57,Entregue,48,False,57.0,False,109.57
+880,Norte,App,,22.08,Cancelado,50,False,,False,22.08
+475,Centro,App,49.0,130.99,Entregue,44,False,49.0,False,130.99
+944,Oeste,App,53.0,104.35,Entregue,43,False,53.0,False,104.35
+961,Oeste,App,31.0,46.52,Entregue,39,False,31.0,False,46.52
+573,Leste,App,,86.14,Em Preparo,41,False,,False,86.14
+407,Norte,App,59.0,98.39,Entregue,38,False,59.0,False,98.39
+781,Oeste,App,46.0,37.49,Entregue,49,False,46.0,False,37.49
+872,Norte,App,,53.29,Em Preparo,39,False,,False,53.29
+847,Leste,App,40.0,132.67,Entregue,40,False,40.0,False,132.67
+774,Leste,App,49.0,35.31,Entregue,39,False,49.0,False,35.31
+962,Centro,App,40.0,105.85,Entregue,53,False,40.0,False,105.85
+97,Sul,App,10.0,63.45,Entregue,38,False,10.0,False,63.45
+1161,Leste,App,,75.31,Cancelado,38,False,,False,75.31
+977,Centro,App,,20.25,Cancelado,31,False,,False,20.25
+827,Norte,App,,136.91,Cancelado,36,False,,False,136.91
+833,Leste,App,,43.59,Cancelado,41,False,,False,43.59
+699,Leste,Site,63.0,155.77,Entregue,43,False,63.0,False,155.77
+429,Norte,App,,101.65,Cancelado,35,False,,False,101.65
+206,Sul,Site,54.0,81.34,Entregue,46,False,54.0,False,81.34
+84,Norte,Site,,98.22,Cancelado,27,False,,False,98.22
+286,Centro,Site,47.0,40.15,Entregue,35,False,47.0,False,40.15
+640,Leste,App,,137.05,Cancelado,48,False,,False,137.05
+256,Centro,App,18.0,81.69,Entregue,27,False,18.0,False,81.69
+662,Oeste,Site,,64.43,Cancelado,42,False,,False,64.43
+600,Sul,App,,83.17,Em Preparo,55,False,,False,83.17
+54,Centro,App,37.0,92.78,Entregue,31,False,37.0,False,92.78
+269,Oeste,App,50.0,128.64,Entregue,42,False,50.0,False,128.64
+635,Sul,Site,32.0,112.58,Entregue,26,False,32.0,False,112.58
+494,Oeste,Telefone,,74.36,Cancelado,50,False,,False,74.36
+50,Sul,App,57.0,26.38,Entregue,50,False,57.0,False,26.38
+1155,Oeste,Site,35.0,155.76,Entregue,36,False,35.0,False,155.76
+1070,Sul,Site,33.0,52.99,Entregue,53,False,33.0,False,52.99
+466,Sul,App,52.0,147.1,Entregue,48,False,52.0,False,147.1
+35,Leste,Site,22.0,40.49,Entregue,53,False,22.0,False,40.49
+986,Leste,App,58.0,87.41,Entregue,37,False,58.0,False,87.41
+754,Oeste,App,62.0,60.72,Entregue,40,False,62.0,False,60.72
+453,Oeste,App,31.0,30.84,Entregue,38,False,31.0,False,30.84
+160,Oeste,App,34.0,103.62,Entregue,29,False,34.0,False,103.62
+1164,Leste,Site,39.0,125.81,Entregue,35,False,39.0,False,125.81
+1185,Oeste,App,67.0,67.72,Entregue,51,False,67.0,False,67.72
+399,Centro,App,61.0,21.27,Entregue,34,False,61.0,False,21.27
+882,Oeste,App,,99.47,Cancelado,49,False,,False,99.47
+1069,Centro,App,,100.06,Entregue,28,True,44.5,False,100.06
+1115,Oeste,App,50.0,59.33,Entregue,51,False,50.0,False,59.33
+868,Leste,Telefone,41.0,137.21,Entregue,34,False,41.0,False,137.21
+66,Leste,App,39.0,134.73,Entregue,31,False,39.0,False,134.73
+436,Norte,App,33.0,98.42,Entregue,28,False,33.0,False,98.42
+198,Sul,Telefone,,155.82,Em Preparo,29,False,,False,155.82
+941,Centro,App,41.0,,Entregue,40,False,41.0,True,86.08
+1032,Sul,Site,55.0,37.59,Entregue,53,False,55.0,False,37.59
+1075,Centro,App,42.0,54.84,Entregue,53,False,42.0,False,54.84
+551,Sul,App,49.0,25.49,Entregue,46,False,49.0,False,25.49
+252,Centro,Telefone,39.0,106.96,Entregue,44,False,39.0,False,106.96
+840,Centro,Site,61.0,134.86,Entregue,50,False,61.0,False,134.86
+354,Norte,Site,24.0,91.71,Entregue,35,False,24.0,False,91.71
+974,Norte,Telefone,44.0,55.74,Entregue,53,False,44.0,False,55.74
+753,Leste,App,,25.02,Cancelado,34,False,,False,25.02
+152,Leste,App,56.0,155.1,Entregue,55,False,56.0,False,155.1
+372,Norte,App,46.0,73.33,Entregue,54,False,46.0,False,73.33
+345,Centro,App,53.0,94.71,Entregue,52,False,53.0,False,94.71
+849,Oeste,Telefone,,116.25,Em Preparo,55,False,,False,116.25
+249,Oeste,Site,17.0,100.7,Entregue,25,False,17.0,False,100.7
+581,Sul,App,,62.7,Entregue,49,True,44.5,False,62.7
+251,Sul,App,40.0,73.57,Entregue,37,False,40.0,False,73.57
+912,Sul,Site,39.0,120.25,Entregue,29,False,39.0,False,120.25
+376,Centro,App,32.0,29.56,Entregue,35,False,32.0,False,29.56
+1157,Leste,App,30.0,138.91,Entregue,27,False,30.0,False,138.91
+1101,Leste,App,,40.47,Cancelado,28,False,,False,40.47
+650,Centro,App,27.0,115.78,Entregue,34,False,27.0,False,115.78
+1029,Oeste,App,44.0,22.69,Entregue,30,False,44.0,False,22.69
+596,Oeste,Site,59.0,102.97,Entregue,43,False,59.0,False,102.97
+503,Centro,Telefone,52.0,95.98,Entregue,41,False,52.0,False,95.98
+789,Leste,App,31.0,151.5,Entregue,30,False,31.0,False,151.5
+5,Centro,App,26.0,39.38,Entregue,42,False,26.0,False,39.38
+333,Oeste,App,54.0,141.69,Entregue,43,False,54.0,False,141.69
+618,Norte,Site,59.0,156.06,Entregue,50,False,59.0,False,156.06
+417,Sul,App,45.0,40.91,Entregue,30,False,45.0,False,40.91
+898,Oeste,App,26.0,77.19,Entregue,50,False,26.0,False,77.19
+349,Leste,App,62.0,26.4,Entregue,55,False,62.0,False,26.4
+704,Oeste,App,51.0,135.18,Entregue,53,False,51.0,False,135.18
+514,Oeste,Telefone,56.0,105.12,Entregue,38,False,56.0,False,105.12
+186,Oeste,App,25.0,75.05,Entregue,33,False,25.0,False,75.05
+1100,Sul,App,40.0,106.32,Entregue,53,False,40.0,False,106.32
+651,Sul,App,24.0,111.21,Entregue,28,False,24.0,False,111.21
+471,Sul,App,67.0,87.79,Entregue,39,False,67.0,False,87.79
+443,Sul,App,40.0,24.45,Entregue,32,False,40.0,False,24.45
+1181,Sul,App,71.0,107.95,Entregue,51,False,71.0,False,107.95
+910,Leste,Telefone,10.0,125.22,Entregue,25,False,10.0,False,125.22
+467,Norte,App,,101.29,Cancelado,28,False,,False,101.29
+570,Sul,App,40.0,131.25,Entregue,53,False,40.0,False,131.25
+690,Oeste,App,71.0,116.42,Entregue,52,False,71.0,False,116.42
+805,Norte,Site,,77.7,Cancelado,50,False,,False,77.7
+705,Oeste,App,70.0,112.25,Entregue,53,False,70.0,False,112.25
+373,Oeste,App,47.0,24.89,Entregue,44,False,47.0,False,24.89
+1025,Norte,Site,55.0,37.44,Entregue,33,False,55.0,False,37.44
+583,Sul,Site,37.0,86.53,Entregue,35,False,37.0,False,86.53
+359,Centro,Telefone,53.0,66.6,Entregue,54,False,53.0,False,66.6
+728,Sul,App,,100.07,Entregue,36,True,44.5,False,100.07
+902,Sul,Site,,54.2,Em Preparo,29,False,,False,54.2
+118,Sul,App,39.0,32.36,Entregue,52,False,39.0,False,32.36
+162,Oeste,App,,123.8,Cancelado,40,False,,False,123.8
+871,Leste,Site,,156.81,Cancelado,48,False,,False,156.81
+1102,Norte,App,,86.4,Cancelado,51,False,,False,86.4
+4,Norte,Site,20.0,79.96,Entregue,26,False,20.0,False,79.96
+447,Centro,Telefone,62.0,89.02,Entregue,51,False,62.0,False,89.02
+484,Norte,Site,34.0,44.01,Entregue,34,False,34.0,False,44.01
+979,Sul,Site,29.0,144.6,Entregue,31,False,29.0,False,144.6
+846,Leste,App,19.0,104.07,Entregue,38,False,19.0,False,104.07
+454,Sul,App,47.0,37.4,Entregue,52,False,47.0,False,37.4
+216,Centro,App,39.0,49.2,Entregue,31,False,39.0,False,49.2
+864,Oeste,App,,151.84,Em Preparo,52,False,,False,151.84
+732,Norte,Site,41.0,,Entregue,39,False,41.0,True,86.08
+267,Leste,Site,36.0,70.17,Entregue,33,False,36.0,False,70.17
+795,Sul,App,46.0,150.74,Entregue,53,False,46.0,False,150.74
+94,Sul,App,46.0,73.37,Entregue,55,False,46.0,False,73.37
+74,Oeste,Telefone,25.0,64.48,Entregue,26,False,25.0,False,64.48
+958,Oeste,App,47.0,117.9,Entregue,40,False,47.0,False,117.9
+530,Oeste,App,51.0,154.63,Entregue,45,False,51.0,False,154.63
+810,Centro,App,72.0,110.7,Entregue,49,False,72.0,False,110.7
+1098,Norte,Site,,72.57,Cancelado,55,False,,False,72.57
+1071,Leste,App,58.0,81.23,Entregue,53,False,58.0,False,81.23
+691,Oeste,App,53.0,110.04,Entregue,36,False,53.0,False,110.04
+229,Norte,Telefone,37.0,63.62,Entregue,36,False,37.0,False,63.62
+768,Oeste,Site,,159.05,Entregue,54,True,44.5,False,159.05
+1072,Centro,Site,64.0,95.57,Entregue,46,False,64.0,False,95.57
+1142,Oeste,Site,52.0,155.24,Entregue,40,False,52.0,False,155.24
+1058,Oeste,Site,,33.74,Cancelado,33,False,,False,33.74
+134,Leste,App,30.0,36.21,Entregue,36,False,30.0,False,36.21
+511,Leste,App,14.0,131.9,Entregue,29,False,14.0,False,131.9
+283,Centro,App,56.0,24.99,Entregue,45,False,56.0,False,24.99
+177,Norte,App,,96.03,Em Preparo,42,False,,False,96.03
+14,Oeste,App,,153.21,Em Preparo,48,False,,False,153.21
+1097,Norte,App,18.0,,Entregue,25,False,18.0,True,86.08
+227,Centro,App,,91.23,Em Preparo,33,False,,False,91.23
+1158,Sul,App,36.0,96.31,Entregue,33,False,36.0,False,96.31
+729,Leste,App,,105.79,Em Preparo,27,False,,False,105.79
+36,Norte,Site,43.0,120.57,Entregue,33,False,43.0,False,120.57
+1196,Sul,Site,,67.08,Cancelado,28,False,,False,67.08
+512,Leste,App,41.0,130.81,Entregue,52,False,41.0,False,130.81
+61,Leste,App,47.0,76.63,Entregue,30,False,47.0,False,76.63
+1170,Oeste,App,,100.91,Cancelado,40,False,,False,100.91
+184,Leste,Site,42.0,62.44,Entregue,49,False,42.0,False,62.44
+542,Centro,App,,128.73,Entregue,31,True,44.5,False,128.73
+750,Centro,App,,34.46,Em Preparo,46,False,,False,34.46
+1021,Sul,Telefone,69.0,37.4,Entregue,45,False,69.0,False,37.4
+205,Leste,App,47.0,125.85,Entregue,36,False,47.0,False,125.85
+48,Norte,Site,72.0,121.92,Entregue,54,False,72.0,False,121.92
+1188,Oeste,App,36.0,,Entregue,36,False,36.0,True,86.08
+298,Centro,Site,,79.45,Cancelado,55,False,,False,79.45
+361,Sul,App,39.0,20.29,Entregue,47,False,39.0,False,20.29
+698,Leste,Site,40.0,115.24,Entregue,35,False,40.0,False,115.24
+508,Sul,App,20.0,131.93,Entregue,26,False,20.0,False,131.93
+1063,Centro,Site,30.0,69.24,Entregue,26,False,30.0,False,69.24
+371,Norte,App,21.0,84.69,Entregue,27,False,21.0,False,84.69
+603,Leste,App,,39.41,Em Preparo,28,False,,False,39.41
+731,Sul,Site,43.0,118.62,Entregue,43,False,43.0,False,118.62
+744,Leste,App,,149.52,Entregue,28,True,44.5,False,149.52
+885,Leste,App,39.0,104.85,Entregue,29,False,39.0,False,104.85
+13,Sul,App,,88.51,Em Preparo,54,False,,False,88.51
+414,Leste,App,,159.7,Em Preparo,40,False,,False,159.7
+188,Oeste,App,66.0,19.1,Entregue,52,False,66.0,False,19.1
+899,Sul,App,41.0,114.23,Entregue,34,False,41.0,False,114.23
+1162,Leste,App,43.0,44.16,Entregue,53,False,43.0,False,44.16
+95,Sul,App,63.0,150.51,Entregue,45,False,63.0,False,150.51
+125,Centro,Site,14.0,119.45,Entregue,25,False,14.0,False,119.45
+209,Centro,App,,51.33,Em Preparo,50,False,,False,51.33
+1178,Leste,App,,109.32,Cancelado,25,False,,False,109.32
+15,Sul,App,49.0,,Entregue,44,False,49.0,True,86.08
+1019,Sul,Site,,131.66,Cancelado,33,False,,False,131.66
+106,Oeste,Site,48.0,43.12,Entregue,47,False,48.0,False,43.12
+1015,Oeste,Site,27.0,97.65,Entregue,43,False,27.0,False,97.65
+656,Sul,App,,,Cancelado,33,False,,True,86.08
+113,Centro,App,71.0,,Entregue,55,False,71.0,True,86.08
+845,Leste,Site,45.0,145.82,Entregue,40,False,45.0,False,145.82
+1105,Oeste,Site,62.0,114.02,Entregue,47,False,62.0,False,114.02
+532,Leste,App,42.0,68.3,Entregue,32,False,42.0,False,68.3
+441,Oeste,App,,52.57,Em Preparo,49,False,,False,52.57
+47,Centro,Site,39.0,56.7,Entregue,45,False,39.0,False,56.7
+605,Centro,App,71.0,142.54,Entregue,47,False,71.0,False,142.54
+617,Oeste,App,,48.18,Cancelado,40,False,,False,48.18
+1047,Oeste,App,,42.89,Em Preparo,48,False,,False,42.89
+68,Sul,Site,40.0,42.49,Entregue,46,False,40.0,False,42.49
+29,Oeste,App,41.0,98.77,Entregue,37,False,41.0,False,98.77
+1024,Sul,App,,51.21,Cancelado,33,False,,False,51.21
+934,Centro,App,32.0,113.0,Entregue,29,False,32.0,False,113.0
+816,Norte,App,62.0,61.4,Entregue,48,False,62.0,False,61.4
+960,Sul,App,52.0,158.21,Entregue,34,False,52.0,False,158.21
+1064,Sul,App,44.0,43.65,Entregue,46,False,44.0,False,43.65
+688,Centro,App,68.0,119.18,Entregue,49,False,68.0,False,119.18
+1091,Oeste,Site,39.0,,Entregue,36,False,39.0,True,86.08
+42,Norte,App,,121.79,Cancelado,54,False,,False,121.79
+388,Centro,App,,72.46,Em Preparo,35,False,,False,72.46
+661,Oeste,App,37.0,80.92,Entregue,32,False,37.0,False,80.92
+647,Sul,Site,,23.85,Em Preparo,34,False,,False,23.85
+546,Centro,Site,43.0,109.48,Entregue,34,False,43.0,False,109.48
+311,Norte,Site,28.0,141.23,Entregue,44,False,28.0,False,141.23
+623,Centro,Site,53.0,58.57,Entregue,40,False,53.0,False,58.57
+876,Norte,App,30.0,32.82,Entregue,45,False,30.0,False,32.82
+58,Sul,Site,,140.53,Cancelado,28,False,,False,140.53
+1128,Leste,App,17.0,103.65,Entregue,36,False,17.0,False,103.65
+953,Leste,App,66.0,134.23,Entregue,51,False,66.0,False,134.23
+893,Oeste,Site,31.0,91.0,Entregue,44,False,31.0,False,91.0
+1026,Sul,Site,40.0,33.37,Entregue,30,False,40.0,False,33.37
+179,Sul,App,41.0,89.28,Entregue,52,False,41.0,False,89.28
+255,Leste,App,31.0,20.62,Entregue,43,False,31.0,False,20.62
+746,Sul,App,58.0,84.25,Entregue,35,False,58.0,False,84.25
+242,Oeste,Site,49.0,84.73,Entregue,49,False,49.0,False,84.73
+641,Oeste,App,51.0,35.61,Entregue,38,False,51.0,False,35.61
+96,Sul,App,37.0,47.02,Entregue,35,False,37.0,False,47.02
+12,Centro,App,32.0,140.71,Entregue,42,False,32.0,False,140.71
+1175,Norte,App,46.0,106.7,Entregue,32,False,46.0,False,106.7
+521,Leste,App,66.0,139.03,Entregue,53,False,66.0,False,139.03
+314,Sul,Site,38.0,68.78,Entregue,41,False,38.0,False,68.78
+1066,Sul,Site,,42.03,Em Preparo,44,False,,False,42.03
+1191,Centro,Site,59.0,129.72,Entregue,34,False,59.0,False,129.72
+609,Leste,App,,107.61,Cancelado,28,False,,False,107.61
+875,Centro,App,64.0,111.37,Entregue,46,False,64.0,False,111.37
+988,Sul,App,24.0,138.37,Entregue,25,False,24.0,False,138.37
+594,Oeste,App,44.0,88.58,Entregue,38,False,44.0,False,88.58
+1183,Leste,App,,151.17,Em Preparo,39,False,,False,151.17
+135,Oeste,App,47.0,127.8,Entregue,53,False,47.0,False,127.8
+1159,Norte,Site,27.0,30.7,Entregue,34,False,27.0,False,30.7
+132,Norte,Site,31.0,91.06,Entregue,37,False,31.0,False,91.06
+865,Oeste,Site,49.0,126.8,Entregue,31,False,49.0,False,126.8
+307,Norte,App,39.0,39.1,Entregue,47,False,39.0,False,39.1
+1173,Centro,App,17.0,141.07,Entregue,38,False,17.0,False,141.07
+362,Oeste,Site,31.0,32.31,Entregue,26,False,31.0,False,32.31
+260,Norte,App,48.0,104.66,Entregue,32,False,48.0,False,104.66
+711,Norte,App,,83.61,Em Preparo,30,False,,False,83.61
+1003,Centro,Site,,80.84,Em Preparo,31,False,,False,80.84
+695,Norte,App,52.0,111.71,Entregue,27,False,52.0,False,111.71
+1147,Norte,Site,38.0,31.46,Entregue,37,False,38.0,False,31.46
+104,Centro,Site,31.0,100.99,Entregue,35,False,31.0,False,100.99
+541,Leste,Site,,95.95,Cancelado,49,False,,False,95.95
+51,Sul,App,55.0,71.0,Entregue,41,False,55.0,False,71.0
+933,Oeste,App,46.0,52.63,Entregue,45,False,46.0,False,52.63
+404,Leste,App,47.0,150.34,Entregue,53,False,47.0,False,150.34
+574,Leste,Telefone,44.0,82.03,Entregue,40,False,44.0,False,82.03
+1144,Centro,App,43.0,107.53,Entregue,34,False,43.0,False,107.53
+111,Sul,App,,144.73,Cancelado,50,False,,False,144.73
+461,Norte,Site,35.0,121.7,Entregue,33,False,35.0,False,121.7
+228,Leste,App,38.0,100.64,Entregue,38,False,38.0,False,100.64
+554,Sul,Site,,154.14,Cancelado,51,False,,False,154.14
+83,Sul,App,35.0,109.47,Entregue,36,False,35.0,False,109.47
+851,Sul,App,49.0,97.53,Entregue,38,False,49.0,False,97.53
+469,Norte,Site,42.0,102.37,Entregue,51,False,42.0,False,102.37
+763,Leste,App,39.0,71.27,Entregue,29,False,39.0,False,71.27
+522,Leste,App,41.0,110.07,Entregue,41,False,41.0,False,110.07
+1179,Centro,Site,,,Entregue,45,True,44.5,True,86.08
+224,Oeste,Site,,37.99,Cancelado,42,False,,False,37.99
+386,Sul,App,10.0,45.75,Entregue,40,False,10.0,False,45.75
+904,Norte,App,,148.67,Cancelado,25,False,,False,148.67
+1169,Norte,App,,49.53,Em Preparo,28,False,,False,49.53
+913,Oeste,App,49.0,65.69,Entregue,46,False,49.0,False,65.69
+633,Leste,App,57.0,157.89,Entregue,38,False,57.0,False,157.89
+680,Leste,App,,58.33,Cancelado,50,False,,False,58.33
+329,Sul,Site,85.0,27.03,Entregue,55,False,85.0,False,27.03
+377,Centro,App,25.0,122.34,Entregue,32,False,25.0,False,122.34
+682,Leste,Site,48.0,55.22,Entregue,53,False,48.0,False,55.22
+212,Oeste,Telefone,,70.58,Cancelado,26,False,,False,70.58
+197,Sul,App,27.0,115.93,Entregue,37,False,27.0,False,115.93
+105,Leste,App,68.0,68.6,Entregue,46,False,68.0,False,68.6
+547,Norte,Telefone,22.0,,Entregue,33,False,22.0,True,86.08
+1134,Norte,App,54.0,,Entregue,42,False,54.0,True,86.08
+1116,Centro,App,39.0,39.35,Entregue,31,False,39.0,False,39.35
+1133,Centro,Site,50.0,25.26,Entregue,39,False,50.0,False,25.26
+387,Leste,App,40.0,98.04,Entregue,46,False,40.0,False,98.04
+900,Norte,Site,50.0,120.81,Entregue,32,False,50.0,False,120.81
+812,Leste,Site,40.0,65.49,Entregue,53,False,40.0,False,65.49
+185,Centro,App,77.0,111.25,Entregue,53,False,77.0,False,111.25
+778,Centro,App,36.0,43.89,Entregue,27,False,36.0,False,43.89
+836,Oeste,App,,149.37,Cancelado,37,False,,False,149.37
+929,Centro,Site,64.0,105.4,Entregue,40,False,64.0,False,105.4
+500,Sul,App,,139.04,Em Preparo,50,False,,False,139.04
+760,Sul,Telefone,55.0,24.52,Entregue,53,False,55.0,False,24.52
+465,Norte,App,53.0,144.29,Entregue,52,False,53.0,False,144.29
+796,Sul,App,10.0,66.7,Entregue,27,False,10.0,False,66.7
+210,Leste,App,,80.95,Cancelado,32,False,,False,80.95
+855,Oeste,App,32.0,25.81,Entregue,37,False,32.0,False,25.81
+607,Centro,App,37.0,157.96,Entregue,26,False,37.0,False,157.96
+517,Sul,App,37.0,152.22,Entregue,37,False,37.0,False,152.22
+524,Leste,App,,124.45,Cancelado,47,False,,False,124.45
+1039,Oeste,App,54.0,89.49,Entregue,39,False,54.0,False,89.49
+108,Oeste,App,39.0,19.54,Entregue,26,False,39.0,False,19.54
+423,Sul,App,,134.95,Em Preparo,38,False,,False,134.95
+489,Centro,Telefone,26.0,151.36,Entregue,35,False,26.0,False,151.36
+713,Norte,Site,25.0,63.45,Entregue,29,False,25.0,False,63.45
+980,Leste,App,,156.93,Em Preparo,34,False,,False,156.93
+543,Oeste,Telefone,53.0,90.97,Entregue,54,False,53.0,False,90.97
+545,Centro,Telefone,,85.72,Em Preparo,25,False,,False,85.72
+620,Sul,Site,16.0,61.24,Entregue,25,False,16.0,False,61.24
+167,Centro,Site,,64.27,Cancelado,48,False,,False,64.27
+540,Oeste,Telefone,,149.48,Cancelado,53,False,,False,149.48
+667,Sul,Site,43.0,43.9,Entregue,41,False,43.0,False,43.9
+627,Norte,Site,44.0,100.67,Entregue,54,False,44.0,False,100.67
+951,Norte,Site,75.0,22.38,Entregue,51,False,75.0,False,22.38
+271,Oeste,App,,39.44,Em Preparo,33,False,,False,39.44
+90,Oeste,App,44.0,140.53,Entregue,48,False,44.0,False,140.53
+644,Norte,App,20.0,104.29,Entregue,31,False,20.0,False,104.29
+987,Leste,Site,61.0,148.85,Entregue,52,False,61.0,False,148.85
+887,Norte,App,50.0,45.99,Entregue,49,False,50.0,False,45.99
+285,Oeste,App,57.0,112.09,Entregue,54,False,57.0,False,112.09
+10,Leste,App,26.0,60.9,Entregue,34,False,26.0,False,60.9
+64,Oeste,App,62.0,19.92,Entregue,52,False,62.0,False,19.92
+919,Sul,App,68.0,75.82,Entregue,45,False,68.0,False,75.82
+341,Oeste,App,44.0,124.17,Entregue,46,False,44.0,False,124.17
+684,Leste,App,,90.02,Cancelado,38,False,,False,90.02
+444,Centro,App,73.0,62.38,Entregue,55,False,73.0,False,62.38
+382,Leste,Telefone,59.0,85.77,Entregue,40,False,59.0,False,85.77
+652,Norte,Telefone,18.0,69.27,Entregue,32,False,18.0,False,69.27
+153,Centro,App,64.0,58.01,Entregue,50,False,64.0,False,58.01
+293,Sul,App,37.0,140.74,Entregue,37,False,37.0,False,140.74
+1012,Leste,App,13.0,104.66,Entregue,43,False,13.0,False,104.66
+973,Leste,Site,57.0,115.53,Entregue,54,False,57.0,False,115.53
+1111,Sul,App,,143.15,Em Preparo,45,False,,False,143.15
+364,Oeste,App,39.0,49.98,Entregue,35,False,39.0,False,49.98
+25,Norte,Site,42.0,143.49,Entregue,42,False,42.0,False,143.49
+736,Leste,App,11.0,141.02,Entregue,25,False,11.0,False,141.02
+694,Norte,App,,63.84,Cancelado,29,False,,False,63.84
+116,Centro,App,33.0,127.73,Entregue,34,False,33.0,False,127.73
+719,Centro,Site,42.0,45.24,Entregue,54,False,42.0,False,45.24
+67,Sul,App,39.0,22.12,Entregue,50,False,39.0,False,22.12
+130,Sul,App,40.0,32.33,Entregue,52,False,40.0,False,32.33
+263,Centro,App,39.0,126.3,Entregue,40,False,39.0,False,126.3
+839,Centro,App,52.0,103.2,Entregue,44,False,52.0,False,103.2
+519,Oeste,App,55.0,154.75,Entregue,50,False,55.0,False,154.75
+120,Centro,App,36.0,,Entregue,35,False,36.0,True,86.08
+131,Centro,Site,,146.75,Em Preparo,26,False,,False,146.75
+143,Oeste,App,34.0,44.03,Entregue,27,False,34.0,False,44.03
+821,Sul,App,42.0,,Entregue,30,False,42.0,True,86.08
+57,Centro,App,19.0,71.53,Entregue,34,False,19.0,False,71.53
+1037,Centro,App,40.0,29.64,Entregue,41,False,40.0,False,29.64
+322,Norte,App,29.0,117.3,Entregue,32,False,29.0,False,117.3
+734,Centro,App,32.0,,Entregue,36,False,32.0,True,86.08
+165,Leste,Site,61.0,41.33,Entregue,45,False,61.0,False,41.33
+369,Oeste,App,52.0,82.13,Entregue,54,False,52.0,False,82.13
+446,Oeste,App,40.0,54.24,Entregue,38,False,40.0,False,54.24
+955,Leste,App,64.0,137.58,Entregue,50,False,64.0,False,137.58
+927,Sul,Site,42.0,105.46,Entregue,48,False,42.0,False,105.46
+1010,Oeste,App,,51.3,Entregue,31,True,44.5,False,51.3
+848,Centro,App,59.0,110.67,Entregue,53,False,59.0,False,110.67
+794,Norte,Telefone,37.0,48.99,Entregue,45,False,37.0,False,48.99
+582,Sul,App,31.0,69.16,Entregue,28,False,31.0,False,69.16
+1093,Leste,Site,42.0,83.07,Entregue,40,False,42.0,False,83.07
+1146,Oeste,Telefone,,21.01,Cancelado,53,False,,False,21.01
+257,Sul,App,,49.31,Cancelado,39,False,,False,49.31
+402,Leste,App,49.0,83.08,Entregue,51,False,49.0,False,83.08
+722,Centro,App,51.0,142.37,Entregue,44,False,51.0,False,142.37
+215,Centro,App,,44.46,Cancelado,32,False,,False,44.46
+1060,Leste,App,70.0,146.39,Entregue,38,False,70.0,False,146.39
+757,Leste,App,39.0,69.87,Entregue,30,False,39.0,False,69.87
+1131,Oeste,App,,91.38,Cancelado,30,False,,False,91.38
+829,Centro,App,45.0,141.83,Entregue,32,False,45.0,False,141.83
+219,Centro,App,,105.68,Em Preparo,27,False,,False,105.68
+807,Sul,App,10.0,126.05,Entregue,25,False,10.0,False,126.05
+985,Sul,Site,44.0,59.22,Entregue,34,False,44.0,False,59.22
+151,Sul,Site,27.0,110.34,Entregue,31,False,27.0,False,110.34
+223,Oeste,App,,143.72,Entregue,40,True,44.5,False,143.72
+1114,Leste,App,47.0,25.33,Entregue,46,False,47.0,False,25.33
+121,Leste,Site,,92.16,Cancelado,40,False,,False,92.16
+1171,Norte,Site,33.0,79.26,Entregue,36,False,33.0,False,79.26
+194,Leste,App,42.0,123.14,Entregue,37,False,42.0,False,123.14
+1189,Sul,App,38.0,154.44,Entregue,25,False,38.0,False,154.44
+932,Oeste,Site,44.0,157.13,Entregue,32,False,44.0,False,157.13
+799,Centro,App,,71.06,Em Preparo,49,False,,False,71.06
+931,Leste,Site,19.0,64.44,Entregue,27,False,19.0,False,64.44
+140,Norte,App,51.0,129.64,Entregue,47,False,51.0,False,129.64
+1163,Leste,App,41.0,80.29,Entregue,30,False,41.0,False,80.29
+1088,Sul,App,58.0,60.87,Entregue,46,False,58.0,False,60.87
+422,Oeste,App,73.0,110.15,Entregue,50,False,73.0,False,110.15
+544,Norte,App,42.0,75.29,Entregue,43,False,42.0,False,75.29
+294,Leste,Site,,37.62,Cancelado,28,False,,False,37.62
+265,Leste,Telefone,,68.38,Entregue,30,True,44.5,False,68.38
+1151,Centro,Site,28.0,38.34,Entregue,29,False,28.0,False,38.34
+901,Sul,Site,55.0,48.9,Entregue,40,False,55.0,False,48.9
+55,Leste,Site,,54.51,Em Preparo,51,False,,False,54.51
+485,Oeste,App,,58.87,Em Preparo,38,False,,False,58.87
+926,Oeste,App,14.0,32.8,Entregue,25,False,14.0,False,32.8
+520,Sul,App,34.0,151.34,Entregue,41,False,34.0,False,151.34
+100,Sul,App,53.0,92.7,Entregue,46,False,53.0,False,92.7
+589,Leste,Telefone,62.0,83.29,Entregue,34,False,62.0,False,83.29
+914,Centro,Site,,74.29,Cancelado,34,False,,False,74.29
+766,Leste,App,,57.19,Cancelado,52,False,,False,57.19
+782,Norte,App,49.0,39.06,Entregue,41,False,49.0,False,39.06
+969,Sul,App,,37.89,Em Preparo,34,False,,False,37.89
+943,Leste,App,45.0,65.11,Entregue,32,False,45.0,False,65.11
+196,Centro,App,65.0,133.01,Entregue,49,False,65.0,False,133.01
+172,Centro,App,42.0,81.24,Entregue,37,False,42.0,False,81.24
+942,Leste,Site,51.0,20.1,Entregue,34,False,51.0,False,20.1
+110,Oeste,App,54.0,51.79,Entregue,25,False,54.0,False,51.79
+112,Sul,Site,62.0,21.38,Entregue,54,False,62.0,False,21.38
+146,Centro,App,54.0,20.68,Entregue,33,False,54.0,False,20.68
+325,Sul,App,,72.77,Cancelado,51,False,,False,72.77
+217,Centro,App,77.0,107.87,Entregue,52,False,77.0,False,107.87
+527,Centro,Site,47.0,136.72,Entregue,46,False,47.0,False,136.72
+221,Sul,App,53.0,106.33,Entregue,39,False,53.0,False,106.33
+492,Centro,App,24.0,147.09,Entregue,35,False,24.0,False,147.09
+1113,Oeste,Site,49.0,25.85,Entregue,28,False,49.0,False,25.85
+780,Norte,App,51.0,119.4,Entregue,42,False,51.0,False,119.4
+1095,Oeste,App,47.0,100.38,Entregue,53,False,47.0,False,100.38
+43,Oeste,App,46.0,76.97,Entregue,32,False,46.0,False,76.97
+1197,Oeste,Site,,122.93,Cancelado,39,False,,False,122.93
+1090,Leste,App,66.0,18.72,Entregue,48,False,66.0,False,18.72
+621,Centro,App,24.0,82.14,Entregue,27,False,24.0,False,82.14
+476,Oeste,App,30.0,23.43,Entregue,49,False,30.0,False,23.43
+772,Leste,App,,114.55,Em Preparo,55,False,,False,114.55
+327,Norte,App,36.0,97.31,Entregue,27,False,36.0,False,97.31
+701,Sul,Telefone,51.0,100.53,Entregue,53,False,51.0,False,100.53
+203,Leste,Site,46.0,85.25,Entregue,50,False,46.0,False,85.25
+1081,Sul,Telefone,45.0,67.21,Entregue,38,False,45.0,False,67.21
+1061,Centro,App,31.0,63.03,Entregue,31,False,31.0,False,63.03
+1052,Sul,App,32.0,134.88,Entregue,37,False,32.0,False,134.88
+743,Oeste,App,41.0,34.29,Entregue,45,False,41.0,False,34.29
+411,Leste,App,45.0,33.87,Entregue,43,False,45.0,False,33.87
+291,Leste,Site,19.0,56.15,Entregue,25,False,19.0,False,56.15
+567,Leste,App,15.0,74.12,Entregue,47,False,15.0,False,74.12
+149,Oeste,App,43.0,74.06,Entregue,34,False,43.0,False,74.06
+157,Norte,Telefone,60.0,127.01,Entregue,45,False,60.0,False,127.01
+1176,Oeste,App,40.0,34.45,Entregue,25,False,40.0,False,34.45
+164,Oeste,App,,36.75,Cancelado,36,False,,False,36.75
+331,Norte,Site,52.0,81.68,Entregue,43,False,52.0,False,81.68
+202,Sul,App,32.0,,Entregue,35,False,32.0,True,86.08
+831,Sul,App,,154.39,Cancelado,41,False,,False,154.39
+273,Norte,Telefone,23.0,53.67,Entregue,26,False,23.0,False,53.67
+669,Centro,App,23.0,98.68,Entregue,33,False,23.0,False,98.68
+710,Norte,App,74.0,21.0,Entregue,53,False,74.0,False,21.0
+785,Norte,Telefone,66.0,29.81,Entregue,49,False,66.0,False,29.81
+629,Norte,Site,76.0,104.79,Entregue,50,False,76.0,False,104.79
+505,Oeste,App,23.0,43.18,Entregue,31,False,23.0,False,43.18
+195,Sul,App,,130.57,Cancelado,35,False,,False,130.57
+28,Sul,App,,66.79,Cancelado,42,False,,False,66.79
+234,Norte,Site,,113.54,Cancelado,26,False,,False,113.54
+1048,Leste,App,,46.35,Cancelado,47,False,,False,46.35
+645,Sul,App,51.0,100.84,Entregue,31,False,51.0,False,100.84
+1079,Centro,Site,48.0,104.74,Entregue,39,False,48.0,False,104.74
+590,Oeste,Telefone,18.0,25.31,Entregue,25,False,18.0,False,25.31
+248,Sul,Site,,41.49,Em Preparo,41,False,,False,41.49
+2,Oeste,App,32.0,64.31,Entregue,43,False,32.0,False,64.31
+139,Centro,App,27.0,67.97,Entregue,38,False,27.0,False,67.97
+568,Centro,App,38.0,102.43,Entregue,35,False,38.0,False,102.43
+246,Centro,App,16.0,52.47,Entregue,27,False,16.0,False,52.47
+727,Centro,Site,66.0,49.12,Entregue,54,False,66.0,False,49.12
+1049,Oeste,App,50.0,40.05,Entregue,51,False,50.0,False,40.05
+302,Oeste,Site,60.0,149.96,Entregue,44,False,60.0,False,149.96
+183,Leste,App,60.0,59.69,Entregue,49,False,60.0,False,59.69
+553,Leste,App,30.0,96.37,Entregue,47,False,30.0,False,96.37
+46,Leste,Site,34.0,70.91,Entregue,31,False,34.0,False,70.91
+638,Oeste,Site,,64.0,Em Preparo,48,False,,False,64.0
+759,Leste,App,41.0,131.31,Entregue,43,False,41.0,False,131.31
+1180,Leste,Site,66.0,82.35,Entregue,55,False,66.0,False,82.35
+101,Oeste,App,43.0,124.7,Entregue,49,False,43.0,False,124.7
+1104,Leste,App,54.0,135.99,Entregue,54,False,54.0,False,135.99
+552,Norte,App,,67.43,Em Preparo,53,False,,False,67.43
+1152,Sul,App,13.0,19.37,Entregue,33,False,13.0,False,19.37
+714,Leste,App,21.0,23.88,Entregue,27,False,21.0,False,23.88
+16,Oeste,App,61.0,105.93,Entregue,54,False,61.0,False,105.93
+631,Norte,Site,59.0,94.52,Entregue,55,False,59.0,False,94.52
+873,Leste,App,43.0,91.36,Entregue,47,False,43.0,False,91.36
+321,Leste,Site,,30.71,Cancelado,31,False,,False,30.71
+230,Oeste,App,27.0,124.42,Entregue,26,False,27.0,False,124.42
+403,Centro,App,24.0,83.4,Entregue,37,False,24.0,False,83.4
+296,Leste,Site,33.0,95.63,Entregue,27,False,33.0,False,95.63
+1143,Oeste,Site,,,Cancelado,48,False,,True,86.08
+1044,Norte,Telefone,61.0,137.88,Entregue,39,False,61.0,False,137.88
+957,Oeste,App,28.0,46.78,Entregue,39,False,28.0,False,46.78
+464,Leste,Telefone,64.0,61.51,Entregue,49,False,64.0,False,61.51
+226,Sul,App,55.0,,Entregue,30,False,55.0,True,86.08
+136,Leste,Telefone,,154.79,Cancelado,40,False,,False,154.79
+741,Norte,App,66.0,78.89,Entregue,46,False,66.0,False,78.89
+825,Norte,App,51.0,136.73,Entregue,44,False,51.0,False,136.73
+498,Sul,App,23.0,72.56,Entregue,36,False,23.0,False,72.56
+169,Centro,App,49.0,94.85,Entregue,46,False,49.0,False,94.85
+550,Centro,App,47.0,51.89,Entregue,53,False,47.0,False,51.89
+332,Oeste,Site,34.0,,Entregue,32,False,34.0,True,86.08
+410,Oeste,Site,,,Entregue,52,True,44.5,True,86.08
+611,Centro,App,40.0,134.49,Entregue,44,False,40.0,False,134.49
+838,Oeste,Site,48.0,111.15,Entregue,53,False,48.0,False,111.15
+1018,Centro,App,24.0,80.57,Entregue,37,False,24.0,False,80.57
+866,Centro,App,49.0,87.72,Entregue,54,False,49.0,False,87.72
+468,Sul,App,,124.99,Cancelado,41,False,,False,124.99
+409,Leste,App,,116.06,Cancelado,42,False,,False,116.06
+370,Sul,Site,52.0,154.14,Entregue,49,False,52.0,False,154.14
+1126,Oeste,App,40.0,128.48,Entregue,27,False,40.0,False,128.48
+559,Centro,App,10.0,84.63,Entregue,25,False,10.0,False,84.63
+89,Centro,Site,32.0,108.54,Entregue,39,False,32.0,False,108.54
+170,Oeste,Telefone,50.0,153.33,Entregue,47,False,50.0,False,153.33
+999,Centro,App,58.0,81.31,Entregue,55,False,58.0,False,81.31
+75,Norte,App,,24.23,Em Preparo,44,False,,False,24.23
+129,Norte,Site,,119.24,Entregue,46,True,44.5,False,119.24
+1067,Norte,App,23.0,126.19,Entregue,26,False,23.0,False,126.19
+577,Leste,Site,82.0,129.07,Entregue,55,False,82.0,False,129.07
+1009,Norte,App,55.0,115.97,Entregue,53,False,55.0,False,115.97
+268,Sul,App,,87.0,Cancelado,36,False,,False,87.0
+71,Sul,App,48.0,120.13,Entregue,40,False,48.0,False,120.13
+145,Norte,App,,157.25,Em Preparo,52,False,,False,157.25
+103,Centro,App,44.0,97.77,Entregue,33,False,44.0,False,97.77
+440,Norte,App,,39.43,Cancelado,53,False,,False,39.43
+1045,Oeste,App,41.0,23.37,Entregue,44,False,41.0,False,23.37
+499,Centro,Site,28.0,158.66,Entregue,30,False,28.0,False,158.66
+634,Oeste,App,57.0,61.02,Entregue,55,False,57.0,False,61.02
+375,Sul,Site,70.0,34.74,Entregue,49,False,70.0,False,34.74
+344,Oeste,Site,43.0,120.5,Entregue,50,False,43.0,False,120.5
+192,Sul,App,,66.11,Cancelado,52,False,,False,66.11
+34,Sul,App,36.0,95.95,Entregue,26,False,36.0,False,95.95
+504,Oeste,Telefone,28.0,83.21,Entregue,26,False,28.0,False,83.21
+947,Oeste,App,66.0,103.73,Entregue,28,False,66.0,False,103.73
+474,Norte,App,50.0,26.43,Entregue,44,False,50.0,False,26.43
+578,Leste,App,44.0,134.76,Entregue,48,False,44.0,False,134.76
+264,Sul,App,54.0,98.56,Entregue,48,False,54.0,False,98.56
+419,Leste,App,59.0,116.23,Entregue,41,False,59.0,False,116.23
+879,Leste,App,23.0,159.25,Entregue,26,False,23.0,False,159.25
+1083,Sul,App,17.0,143.3,Entregue,30,False,17.0,False,143.3
+723,Sul,App,43.0,38.95,Entregue,54,False,43.0,False,38.95
+1199,Leste,App,62.0,42.23,Entregue,47,False,62.0,False,42.23
+258,Centro,Site,,101.83,Cancelado,31,False,,False,101.83
+22,Oeste,Site,33.0,81.0,Entregue,47,False,33.0,False,81.0
+702,Oeste,Telefone,39.0,153.81,Entregue,38,False,39.0,False,153.81
+1122,Leste,App,43.0,74.44,Entregue,36,False,43.0,False,74.44
+1110,Leste,App,46.0,36.76,Entregue,45,False,46.0,False,36.76
+102,Centro,App,,74.9,Em Preparo,44,False,,False,74.9
+572,Norte,App,53.0,41.27,Entregue,39,False,53.0,False,41.27
+199,Norte,App,,43.87,Cancelado,55,False,,False,43.87
+852,Centro,App,33.0,155.97,Entregue,42,False,33.0,False,155.97
+150,Oeste,App,42.0,28.25,Entregue,51,False,42.0,False,28.25
+791,Centro,App,10.0,31.26,Entregue,27,False,10.0,False,31.26
+1149,Sul,App,,54.38,Em Preparo,26,False,,False,54.38
+593,Sul,Site,49.0,123.33,Entregue,49,False,49.0,False,123.33
+861,Sul,App,47.0,48.13,Entregue,36,False,47.0,False,48.13
+1108,Oeste,App,,47.7,Cancelado,26,False,,False,47.7
+601,Sul,App,48.0,76.12,Entregue,26,False,48.0,False,76.12
+1089,Norte,Telefone,,46.08,Cancelado,53,False,,False,46.08
+24,Norte,App,,21.8,Cancelado,41,False,,False,21.8
+874,Oeste,App,45.0,65.89,Entregue,46,False,45.0,False,65.89
+353,Oeste,Site,42.0,26.47,Entregue,34,False,42.0,False,26.47
+33,Centro,App,,64.1,Em Preparo,43,False,,False,64.1
+730,Norte,App,61.0,127.26,Entregue,49,False,61.0,False,127.26
+636,Centro,App,,127.38,Cancelado,44,False,,False,127.38
+614,Oeste,App,45.0,106.94,Entregue,45,False,45.0,False,106.94
+591,Norte,App,20.0,62.33,Entregue,27,False,20.0,False,62.33
+70,Centro,App,37.0,63.87,Entregue,27,False,37.0,False,63.87
+560,Oeste,App,39.0,33.64,Entregue,35,False,39.0,False,33.64
+909,Norte,App,,43.01,Cancelado,33,False,,False,43.01
+970,Leste,Site,21.0,102.47,Entregue,37,False,21.0,False,102.47
+69,Centro,Site,29.0,118.48,Entregue,25,False,29.0,False,118.48
+1141,Oeste,App,41.0,20.22,Entregue,46,False,41.0,False,20.22
+642,Norte,App,,132.35,Em Preparo,27,False,,False,132.35
+518,Oeste,App,34.0,41.71,Entregue,42,False,34.0,False,41.71
+191,Oeste,App,,141.65,Em Preparo,43,False,,False,141.65
+350,Centro,App,,76.49,Cancelado,25,False,,False,76.49
+643,Centro,Site,40.0,24.15,Entregue,50,False,40.0,False,24.15
+163,Leste,App,47.0,134.03,Entregue,36,False,47.0,False,134.03
+984,Oeste,App,44.0,110.83,Entregue,49,False,44.0,False,110.83
+686,Oeste,App,56.0,139.62,Entregue,47,False,56.0,False,139.62
+689,Sul,App,40.0,24.71,Entregue,26,False,40.0,False,24.71
+395,Norte,Telefone,68.0,46.47,Entregue,54,False,68.0,False,46.47
+1136,Centro,App,,96.52,Cancelado,44,False,,False,96.52
+779,Sul,Telefone,,147.55,Cancelado,46,False,,False,147.55
+72,Norte,Telefone,51.0,117.14,Entregue,54,False,51.0,False,117.14
+343,Leste,App,45.0,38.35,Entregue,35,False,45.0,False,38.35
+374,Sul,App,,34.73,Cancelado,32,False,,False,34.73
+978,Leste,Telefone,46.0,106.71,Entregue,36,False,46.0,False,106.71
+32,Norte,App,44.0,157.04,Entregue,38,False,44.0,False,157.04
+330,Oeste,Site,,53.7,Cancelado,25,False,,False,53.7
+431,Oeste,App,,81.14,Em Preparo,41,False,,False,81.14
+783,Oeste,App,,56.78,Em Preparo,43,False,,False,56.78
+622,Leste,App,45.0,43.75,Entregue,34,False,45.0,False,43.75
+147,Sul,App,27.0,152.11,Entregue,28,False,27.0,False,152.11
+1062,Leste,App,42.0,31.11,Entregue,32,False,42.0,False,31.11
+526,Norte,App,29.0,136.84,Entregue,40,False,29.0,False,136.84
+674,Norte,App,41.0,29.73,Entregue,53,False,41.0,False,29.73
+660,Leste,Site,42.0,31.0,Entregue,31,False,42.0,False,31.0
+608,Oeste,Site,45.0,28.25,Entregue,35,False,45.0,False,28.25
+292,Norte,App,,153.15,Cancelado,25,False,,False,153.15
+1085,Sul,App,77.0,47.3,Entregue,47,False,77.0,False,47.3
+1106,Sul,App,15.0,79.99,Entregue,31,False,15.0,False,79.99
+884,Oeste,App,51.0,155.2,Entregue,40,False,51.0,False,155.2
+613,Centro,App,36.0,69.95,Entregue,47,False,36.0,False,69.95
+483,Centro,Site,79.0,151.46,Entregue,52,False,79.0,False,151.46
+245,Leste,App,54.0,27.5,Entregue,40,False,54.0,False,27.5
+1123,Sul,App,,67.16,Em Preparo,49,False,,False,67.16
+990,Centro,App,54.0,59.52,Entregue,41,False,54.0,False,59.52
+625,Leste,App,28.0,55.8,Entregue,28,False,28.0,False,55.8
+38,Oeste,Site,54.0,128.23,Entregue,47,False,54.0,False,128.23
+672,Norte,App,,82.88,Cancelado,55,False,,False,82.88
+1011,Oeste,App,36.0,142.25,Entregue,43,False,36.0,False,142.25
+981,Leste,App,47.0,147.41,Entregue,29,False,47.0,False,147.41
+906,Sul,App,67.0,141.56,Entregue,51,False,67.0,False,141.56
+390,Oeste,Site,22.0,115.86,Entregue,27,False,22.0,False,115.86
+673,Sul,App,31.0,53.41,Entregue,27,False,31.0,False,53.41
+1040,Centro,App,60.0,34.01,Entregue,48,False,60.0,False,34.01
+745,Centro,Site,24.0,27.24,Entregue,32,False,24.0,False,27.24
+1150,Sul,Site,51.0,137.69,Entregue,48,False,51.0,False,137.69
+62,Sul,Telefone,40.0,51.54,Entregue,25,False,40.0,False,51.54
+895,Oeste,Site,54.0,61.29,Entregue,41,False,54.0,False,61.29
+232,Leste,Telefone,47.0,22.74,Entregue,48,False,47.0,False,22.74
+602,Centro,App,,76.82,Cancelado,43,False,,False,76.82
+1054,Leste,App,,79.45,Cancelado,29,False,,False,79.45
+287,Oeste,App,72.0,53.6,Entregue,46,False,72.0,False,53.6
+1132,Norte,App,45.0,120.62,Entregue,40,False,45.0,False,120.62
+1129,Sul,Site,47.0,50.18,Entregue,42,False,47.0,False,50.18
+274,Sul,App,30.0,33.16,Entregue,25,False,30.0,False,33.16
+771,Centro,Telefone,40.0,51.62,Entregue,43,False,40.0,False,51.62
+564,Sul,Site,32.0,139.16,Entregue,51,False,32.0,False,139.16
+671,Centro,App,45.0,32.69,Entregue,43,False,45.0,False,32.69
+87,Centro,App,34.0,63.55,Entregue,36,False,34.0,False,63.55
+107,Sul,Site,58.0,98.88,Entregue,30,False,58.0,False,98.88
+416,Oeste,Site,36.0,21.83,Entregue,30,False,36.0,False,21.83
+502,Leste,Site,14.0,59.9,Entregue,29,False,14.0,False,59.9
+1035,Sul,App,60.0,106.07,Entregue,53,False,60.0,False,106.07
+481,Leste,Telefone,22.0,126.76,Entregue,34,False,22.0,False,126.76
+304,Norte,App,38.0,150.31,Entregue,31,False,38.0,False,150.31
+697,Sul,App,,,Cancelado,35,False,,True,86.08
+52,Centro,App,59.0,99.28,Entregue,54,False,59.0,False,99.28
+26,Norte,Site,44.0,107.6,Entregue,32,False,44.0,False,107.6
+891,Leste,App,14.0,19.66,Entregue,26,False,14.0,False,19.66
+208,Norte,App,46.0,97.62,Entregue,31,False,46.0,False,97.62
+168,Centro,App,,86.69,Em Preparo,54,False,,False,86.69
+558,Leste,App,,20.24,Cancelado,31,False,,False,20.24
+1118,Leste,Site,49.0,115.61,Entregue,43,False,49.0,False,115.61
+733,Norte,Site,36.0,61.87,Entregue,42,False,36.0,False,61.87
+834,Leste,Site,51.0,154.83,Entregue,48,False,51.0,False,154.83
+346,Leste,App,52.0,60.78,Entregue,43,False,52.0,False,60.78
+1109,Oeste,Site,58.0,62.17,Entregue,46,False,58.0,False,62.17
+549,Centro,App,57.0,146.15,Entregue,51,False,57.0,False,146.15
+472,Oeste,Site,39.0,40.55,Entregue,45,False,39.0,False,40.55
+337,Oeste,Site,,77.27,Cancelado,43,False,,False,77.27
+128,Centro,App,37.0,136.99,Entregue,32,False,37.0,False,136.99
+166,Oeste,App,43.0,79.72,Entregue,41,False,43.0,False,79.72
+1027,Centro,Site,48.0,43.15,Entregue,50,False,48.0,False,43.15
+324,Leste,Site,28.0,63.22,Entregue,28,False,28.0,False,63.22
+989,Norte,App,47.0,125.25,Entregue,36,False,47.0,False,125.25
+31,Oeste,App,58.0,29.76,Entregue,54,False,58.0,False,29.76
+37,Centro,App,55.0,60.52,Entregue,51,False,55.0,False,60.52
+804,Sul,App,44.0,,Entregue,51,False,44.0,True,86.08
+8,Leste,Site,51.0,59.71,Entregue,45,False,51.0,False,59.71
+1042,Leste,Site,59.0,153.45,Entregue,49,False,59.0,False,153.45
+1103,Leste,App,,70.09,Cancelado,37,False,,False,70.09
+93,Centro,Site,,97.92,Em Preparo,44,False,,False,97.92
+79,Centro,App,58.0,146.27,Entregue,52,False,58.0,False,146.27
+1194,Leste,App,28.0,86.02,Entregue,36,False,28.0,False,86.02
+758,Leste,Site,72.0,42.4,Entregue,48,False,72.0,False,42.4
+418,Oeste,Site,36.0,155.49,Entregue,40,False,36.0,False,155.49
+624,Sul,App,41.0,108.47,Entregue,44,False,41.0,False,108.47
+685,Leste,App,,82.02,Cancelado,48,False,,False,82.02
+592,Centro,App,51.0,159.85,Entregue,38,False,51.0,False,159.85
+835,Oeste,App,57.0,24.65,Entregue,41,False,57.0,False,24.65
+751,Oeste,App,61.0,85.26,Entregue,51,False,61.0,False,85.26
+17,Sul,App,28.0,20.29,Entregue,31,False,28.0,False,20.29
+507,Sul,App,37.0,71.11,Entregue,37,False,37.0,False,71.11
+598,Oeste,App,18.0,88.92,Entregue,31,False,18.0,False,88.92
+996,Norte,Telefone,35.0,,Entregue,40,False,35.0,True,86.08
+39,Oeste,App,18.0,116.06,Entregue,25,False,18.0,False,116.06
+761,Centro,App,,84.38,Entregue,44,True,44.5,False,84.38
+523,Oeste,App,32.0,103.44,Entregue,26,False,32.0,False,103.44
+171,Centro,App,,60.67,Em Preparo,31,False,,False,60.67
+413,Oeste,Site,59.0,31.56,Entregue,54,False,59.0,False,31.56
+148,Centro,App,52.0,35.38,Entregue,42,False,52.0,False,35.38
+735,Centro,App,,151.01,Cancelado,47,False,,False,151.01
+889,Leste,App,45.0,79.15,Entregue,52,False,45.0,False,79.15
+451,Leste,App,22.0,150.0,Entregue,34,False,22.0,False,150.0
+1193,Sul,App,22.0,147.84,Entregue,25,False,22.0,False,147.84
+457,Centro,Site,47.0,40.72,Entregue,44,False,47.0,False,40.72
+658,Leste,App,53.0,76.65,Entregue,51,False,53.0,False,76.65
+1192,Leste,App,61.0,33.61,Entregue,30,False,61.0,False,33.61
+1006,Oeste,App,65.0,58.95,Entregue,53,False,65.0,False,58.95
+538,Centro,App,47.0,65.6,Entregue,33,False,47.0,False,65.6
+739,Sul,Site,68.0,24.5,Entregue,53,False,68.0,False,24.5
+114,Oeste,Site,63.0,120.83,Entregue,45,False,63.0,False,120.83
+1076,Norte,App,,144.06,Em Preparo,34,False,,False,144.06
+777,Oeste,Telefone,27.0,58.81,Entregue,30,False,27.0,False,58.81
+937,Oeste,App,36.0,35.09,Entregue,27,False,36.0,False,35.09
+1119,Sul,App,,77.97,Em Preparo,36,False,,False,77.97
+243,Leste,App,42.0,70.18,Entregue,28,False,42.0,False,70.18
+317,Oeste,App,,65.2,Em Preparo,46,False,,False,65.2
+187,Sul,App,,49.25,Entregue,49,True,44.5,False,49.25
+972,Centro,App,,48.06,Em Preparo,44,False,,False,48.06
+56,Norte,Site,49.0,73.65,Entregue,52,False,49.0,False,73.65
